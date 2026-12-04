@@ -2,9 +2,9 @@
 
 ## GitHub release versus Plugin Directory
 
-The current GitHub release is **0.17.0 — Learning & Academic Mastery**. The installed private plugin was independently verified as **0.15.0 (PRIVATE)**. No 0.17.0 production MCP endpoint, private plugin update or public directory approval has been verified. Historical portal details below must not be mistaken for a new review of the 0.17.0 package.
+**State reviewed 2026-12-04:** GitHub stable `0.17.0`; personal Web Labs `0.20.0-beta.9` installed and source verified 2026-11-26; isolated `0.20.0-beta.10` candidate merged with CI passed, not installed or host-qualified. Public directory approval/publication unverified. See [current state](CS_CURRENT_STATE.md). The earlier 0.15.0 private record and portal findings below are historical. A separate private 0.17.0 record was observed; neither that nor the current Web Labs proves a public directory listing.
 
-## Current portal state (last observation)
+## Historical portal state (last recorded observation; not rechecked on 4 Dec)
 
 Observed in the OpenAI Platform plugin portal on **2026-10-11**:
 
@@ -13,7 +13,7 @@ Observed in the OpenAI Platform plugin portal on **2026-10-11**:
 - publication: **Not published**
 - review status: **Needs attention**
 
-Current findings shown by the portal:
+Findings shown by the portal at that observation:
 
 1. **Support URL is required.**
 2. **OpenAI is not accepting more skills-only submissions at this time.**
@@ -38,7 +38,7 @@ These findings are treated as product constraints, not text to work around.
 
 ### Why MCP
 
-The public portal currently does not accept additional skills-only submissions. The 0.17.0 public distribution target is a **skills + remote MCP** plugin rather than another larger skills-only ZIP.
+The historical portal observation reported that it did not accept additional skills-only submissions; verify the current portal before submitting. The 0.17.0 public distribution target is a **skills + remote MCP** plugin rather than another larger skills-only ZIP.
 
 After an MCP-backed plugin is published, compatible MCP-server/data updates can evolve independently, while bundled skill or metadata changes still require a new plugin ZIP.
 
@@ -68,20 +68,16 @@ The MCP does not expose write tools.
 
 The registry is treated as bounded metadata/evidence. Repository presence does not imply tested, qualified, safe, or recommended.
 
-## Remaining external blocker
+## Remaining external gates (reconciled 2026-12-04)
 
-The repository implementation is not yet public-submission-ready because a remote MCP review requires a real production endpoint.
+The remote Registry endpoint `https://chatgpt-skills.onrender.com/mcp` was deployed and smoke-tested in MCP Inspector for 0.17.0; connected status was rechecked on 4 Dec with 61 distributable metadata entries and a verified snapshot commit/blob. See [current state](CS_CURRENT_STATE.md) and the original [submission record](../submission/cs-navigator-0.17.0.json). The original publication commit remains unknown. Do not treat deployment as directory review.
 
-Required before final 0.17.0 ZIP:
+1. Verify the current portal requirements, domain verification and exact submission state.
+2. Freeze the exact submission artifact and complete applicable native semantic/permission tests and independent review; F3.1/CUR08 and PC-04 remain pending.
+3. Select a qualified release for submission; beta.10 is only a source/build candidate and not a public submission artifact.
+4. Update the existing plugin only after explicit release decision, complete review, publish only if approved, and verify actual directory state.
 
-1. deploy `mcp/cs-registry-server/` to a stable public HTTPS URL ending in `/mcp`;
-2. run MCP Inspector against that production endpoint;
-3. place the verified URL into `plugins/cs-navigator/mcp.json`;
-4. complete domain verification and remote-MCP review material;
-5. run exact-byte plugin qualification;
-6. upload the resulting 0.17.0 ZIP as a new portal version.
-
-The build intentionally refuses to produce a public 0.17.0 package until the production MCP endpoint exists.
+No new portal inspection, upload, approval or public release was performed on 4 Dec. Preserve historical findings and exclusions.
 
 ## Listing identity
 

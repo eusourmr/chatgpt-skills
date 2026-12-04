@@ -1,10 +1,14 @@
-# CS Navigator Navigator
+# CS Navigator
 
 **CS Navigator** is the public product name. `cs-navigator` is the preserved technical router ID. The Navigator is the ChatGPT Skills (CS) capability router that combines **Chat-Native First** with independent trust/evidence context.
 
 For installation and first use, see [Getting Started](GETTING_STARTED.md).
 
 ## Current status
+
+**State reviewed 2026-12-04:** GitHub stable `0.17.0`; personal Web Labs `0.20.0-beta.9` installed and source verified 2026-11-26; isolated `0.20.0-beta.10` candidate merged with CI passed, not installed or host-qualified. Public directory approval/publication unverified. See [current state](CS_CURRENT_STATE.md).
+
+## Historical 0.9.0 checkpoint (not current)
 
 - public product line: **CS Navigator 0.9.0**;
 - qualified package: **R2**;
@@ -19,7 +23,7 @@ Public-directory publication is a separate OpenAI review/publish state and must 
 
 `describe the job → decide whether a skill is needed → smallest useful capability → understand evidence/permissions → continue`
 
-The core stable workflow requires no server, API key, MCP gateway, external account, or local runtime.
+Native-only answers require no external server; the 0.17.0 Evergreen Core uses a connected read-only Registry MCP for capability metadata when needed. Web Labs uses the registered Registry app, not a duplicate portable MCP. Availability and invocation require host evidence.
 
 ## Native-first rule
 
@@ -34,7 +38,7 @@ Examples that normally stay native:
 - straightforward explanation;
 - summarizing a provided file when no specialized workflow is needed.
 
-## What ships in CS Navigator 0.9.0
+## Historical package contents: CS Navigator 0.9.0
 
 - `SKILL.md` — navigation/routing contract;
 - `agents/openai.yaml` — product-facing metadata;

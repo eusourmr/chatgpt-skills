@@ -1,6 +1,8 @@
 # Manutenção do Plugin CS Navigator
 
-> Candidato atual: **CS Navigator 0.9.2 R3-final**. ZIP SHA-256: `890b4a7f8257021e2dedce10bce0abfa415ca4ebbed44de7966d5b90ca38117b`. A requalificação nativa ainda está pendente; publicação pública exige revisão, aprovação e publicação explícita pela OpenAI.
+> Candidato histórico (não atual): **CS Navigator 0.9.2 R3-final**. ZIP SHA-256: `890b4a7f8257021e2dedce10bce0abfa415ca4ebbed44de7966d5b90ca38117b`. A requalificação nativa ainda está pendente; publicação pública exige revisão, aprovação e publicação explícita pela OpenAI.
+
+**Estado revisado em 04/12/2026:** GitHub estável `0.17.0`; Web Labs pessoal `0.20.0-beta.9` instalada e fonte conferida em 26/11; candidata isolada `0.20.0-beta.10` integrada com CI aprovado, não instalada nem homologada no host. Aprovação/publicação no diretório público não verificadas. Veja [estado atual](CS_CURRENT_STATE.md).
 
 [English](PLUGIN_MAINTENANCE.md)
 
@@ -14,11 +16,11 @@ Este documento é o checklist permanente de release e atualização do CS Naviga
 | Marketplace GitHub fixado em tag/SHA | **Não muda de versão sozinho** | Alterar deliberadamente o ref para a nova tag/SHA qualificada |
 | Plugin enviado manualmente por ZIP no workspace | **Não** | Abrir o plugin e enviar a nova versão |
 | Plugin Directory público da OpenAI | **Não para mudanças de metadata/skills empacotadas** | Enviar novo ZIP para o **mesmo plugin existente**, passar checks/review e publicar a versão aprovada |
-| Implementação MCP hospedada de plugin já publicado | Mudanças elegíveis do servidor/ferramentas podem entrar pelo fluxo de scans MCP | Publicar o servidor e revisar/solicitar rescan quando necessário; isso não vale para atualizações do pacote de skills do CS Navigator |
+| Implementação MCP hospedada de plugin já publicado | Mudanças elegíveis do servidor/ferramentas podem entrar pelo fluxo de scans MCP | Publicar o servidor e revisar/solicitar rescan quando necessário; isso não atualiza Skills/metadados empacotados do CS Navigator |
 
 ## Regra atual do CS Navigator
 
-O CS Navigator é um plugin **skills-only**.
+A arquitetura estável 0.17.0 é **Skills + MCP remoto somente leitura**; a Web Labs privada usa o vínculo com o app Registry existente, sem MCP portátil duplicado. Pacotes históricos skills-only não representam a arquitetura atual. Atualizações pessoais são explícitas; sync do GitHub não prova alteração na conta.
 
 Portanto, uma nova versão do CS Navigator **não deve ser considerada atualizada no Plugin Directory público só porque o GitHub mudou**.
 
@@ -49,7 +51,7 @@ Usar dois modos de forma consciente:
 
 Acompanhar `main` ou branch candidata apenas em workspaces controlados.
 
-- O marketplace GitHub verifica atualizações diariamente.
+- Quando suportado pelo host, o marketplace gerenciado pode verificar atualizações; confirmar cadência e disponibilidade antes da release.
 - Use **Sync now** quando precisar atualizar imediatamente.
 - Se uma atualização de plugin for inválida, o ChatGPT mantém a última versão importada que funcionava.
 
@@ -60,7 +62,7 @@ Prefira tag de release qualificada ou commit SHA imutável.
 Exemplo:
 
 ```text
-cs-navigator-v0.9.2
+cs-navigator-v0.17.0
 ```
 
 Uma tag/SHA fica fixada de propósito. Ela não avança para uma versão posterior só porque a `main` avançou. Mude o ref do marketplace apenas depois que a nova release passar por todos os gates.

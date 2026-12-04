@@ -1,6 +1,6 @@
 # CS Navigator — active roadmap
 
-Phase 3 baseline reviewed on **2026-11-06**, starting from `main` at `df4e7e4` (merged PR #130). Current personal plugin installation verified on **2026-11-26**; retain the earlier baseline as history.
+Phase 3 baseline reviewed on **2026-11-06**, starting from `main` at `df4e7e4` (merged PR #130). Current personal plugin installation verified on **2026-11-26**; repository and live Registry reviewed **2026-12-04**. See [current state](docs/CS_CURRENT_STATE.md); earlier milestones below are historical.
 This page is the forward plan. The previous release-by-release roadmap is
 preserved in [the historical archive](docs/archive/ROADMAP_PRE_PHASE3_2026-11-06.md).
 Read the [maturity review in Portuguese](docs/CS_ROADMAP_REVIEW_2026-11-06.md),
@@ -25,7 +25,8 @@ Product positioning: **"CS Navigator é o canivete suíço para quem quer usar o
 | Private Web Labs `0.20.0-beta.8` | **Installed in personal account, source reread:** six Skills and nine rules; package CI passed | Automatic activation/skill selection in a fresh chat, independent outcomes and A/B advantage |
 | Private Web Labs `0.20.0-beta.9` | **Installed 26 Nov 2026, read back:** 21 files, six Skills and CS-SQ-01; nine existing curator rules preserved | New-chat auto-routing, independent behavior and A/B quality improvement remain unqualified |
 | Original Labs `0.20.0-beta.3` | Historical comparison/rollback reference | A reason to reopen the completed Web connection investigation |
-| Registry | 63 source entries, 61 distributable; read-only metadata | Installation or execution of those 61 capabilities; immutable publication provenance (`development` remains) |
+| Private Web Labs `0.20.0-beta.10` | Isolated candidate merged via PR #147; four CI workflows passed, reproducible package | Installation, independent host behavior and A/B advantage; 12 WEB cases planned |
+| Registry | 63 source entries, 61 distributable; live read-only status rechecked 04 Dec; pinned commit/blob snapshot | Installation or execution of those 61 capabilities; original publication commit unknown (`raw_source_commit=development`) |
 | Quality catalog | 79 items including 48 drafts; separate editorial catalog has 80 entries | Individual qualification of the 48 drafts |
 | Phase 3 start | Evidence checker, neutral packets, three source reviews; synthetic regression reproduced | New independent ROUTE-01/02 host passes, a clean A/B outcome, draft promotions |
 
@@ -37,13 +38,14 @@ outcome are distinct evidence states. A CI pass does not merge these states.
 | Priority | Milestone and scope | Exit evidence | Dependencies |
 | --- | --- | --- | --- |
 | P0 | **F3.1 — minimal and substantive routing.** ROUTE-01 stays native; ROUTE-02 reads and applies the appropriate specialist. Preserve negative cases and complete task traces. | Reviewed host receipts, response and executed regressions; count unnecessary calls. Separate development rehearsals from host trials. | HOST-03R already closed; no reconnection work |
-| P0 | **F3.2 — publication provenance and delivery states.** Bind Registry publication to an immutable source revision/hash and real publication date; distinguish reviewed date from publication date. | Reproducible publication manifest, drift/freshness tests, truthful unknowns and rollback. No cosmetic date refresh. | Separate change/review; preserve production interfaces |
+| Verified scope | **F3.2 — snapshot provenance.** Live commit/blob pin confirmed 23 Nov and 04 Dec; original publication commit remains unknown. | Preserve immutable manifest and fail-closed drift tests; do not backfill invented historical provenance. | Monitor drift; preserve production interfaces |
+| P0 | **CS-WEB-01 — beta.10 qualification.** Build verified; freeze candidate bytes and run WEB01–12. | Separate installation/read receipts, independent host cases, no unsupported compatibility or efficacy claims. | [Isolated experiment](experiments/modern-web-guidance-beta10/README.md); F3.1/PC-04 remain separate |
 | P1 | **F3.3 — small draft batches.** Begin with `capability-preferences`, `context-continuity-manager`, `decision-stop-rule`; inspect duplication and activation boundaries. | Per-skill positive, non-activation, adversarial and permission cases; corrected failures retested against exact bytes; human release decision. | Source review first; excluded healthcare skills stay excluded |
 | P1 | **F3.4 — value and usability.** Evaluate engineering, PT-BR editing and academic writing; observe a new person installing and completing a task. | Frozen rubric, outcomes and friction recorded. A/B only with a separate CS-free control and comparable settings; otherwise descriptive findings. | Available test environments and participant agreement; no private-data telemetry by default |
 | P2 | **F4 — sustainable distribution.** Choose one primary supported Web path, maintain versioned updates and recovery, then decide on public submission. | Third-party install/update/rollback evidence, exact release artifact, permissions/privacy review and explicit publication decision. Claim approval only after actual approval. | F3 evidence and operational ownership |
 | Later | **Evidence-led expansion.** Add profiles, workflows or ecosystem integrations only for unmet jobs. | Demonstrated demand, maintenance owner, license/provenance and measurable acceptance criteria. | Do not replace current gates with catalog-growth goals |
 
-F3.1 and F3.2 can proceed independently. F3.3 begins with source review while
+F3.1 remains independent of the verified F3.2 snapshot scope. F3.3 begins with source review while
 behavioral promotion waits for its own evidence. Do not block all technical work
 because an isolated A/B host is unavailable, and do not turn that limitation into
 a claim of comparative benefit. Dates and release numbers follow the qualified
@@ -64,7 +66,7 @@ scope; this roadmap does not create a new release or rename 0.18 candidates.
 - Batch 01 has **three source reviews and 12 planned, unexecuted behavior cases**.
   `decision-stop-rule` has an explicit-selection default in `agents/openai.yaml`,
   but no activation/non-activation section in its portable `SKILL.md`. **48 remain drafts; zero promotions.**
-- Registry provenance and third-party installation are separate open milestones.
+- Registry snapshot provenance is verified within its bounded scope; original publication commit remains unknown. Third-party installation/update/rollback remains open.
   Do not rewrite historical qualification manifests or the generated progress panel.
 
 ## What to improve next
@@ -98,6 +100,10 @@ reviewed change is authorized. No public release or universal activation is
 announced by this roadmap. Registry metadata never becomes executable remote
 instructions. Keep least privilege, plain language, reversible changes, no paid
 trust and the stronger multi-lens standard for regenerative-core claims.
+
+## Historical development log — dated records, not current status
+
+The following entries preserve the state at their original dates; the active milestones and current state above supersede dated pending claims.
 
 ## PC-01 — engenharia contextual de prompts (laboratório, 22/11/2026)
 
@@ -150,3 +156,7 @@ O procedimento **CS-SQ-01** (compreender → executar → avaliar → corrigir s
 ## 26/11/2026 — beta.9 instalada e fonte relida
 
 A nova beta.9 foi atualizada no plugin privado já existente após a aprovação dos testes do GitHub, com 21 arquivos e seis Skills. A leitura posterior confirmou a presença do ciclo CS-SQ-01 em todas elas, sem nomear terceiros, alterar permissões, adicionar Skills ou ligar UMNOO. [Checkpoint de instalação](docs/CS_BETA9_PLUGIN_INSTALL_2026-11-26.md). A beta.8 permanece baseline para rollback; roteamento em conversas independentes e desempenho A/B permanecem pendentes na issue #144.
+
+## 04/12/2026 — beta.10 e reconciliação de maturidade
+
+CS-WEB-01 integrado na main como experimento isolado via PR #147. Build determinístico e quatro workflows aprovados; beta.9 instalada e produção 0.17.0 preservadas. Nova chamada real do Registry confirmou 61 capacidades e o mesmo snapshot fixado; origem histórica desconhecida. F3.1/CUR08, PC-04, WEB01–12, qualificação dos rascunhos e atualização/rollback por terceiro continuam abertos. Consulte o [estado atual](docs/CS_CURRENT_STATE.md).

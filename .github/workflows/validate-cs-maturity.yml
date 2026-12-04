@@ -1,0 +1,30 @@
+name: Validate CS current maturity documentation
+on:
+  pull_request:
+    paths:
+      - "*.md"
+      - "docs/**"
+      - "catalog.json"
+      - "catalog/**"
+      - "registry/**"
+      - "plugins/cs-navigator/plugin.json"
+      - "plugins/cs-navigator-web-labs-current/**"
+      - "tests/test_cs_maturity_snapshot.py"
+      - "tests/test_project_status_copy.py"
+      - ".github/workflows/validate-cs-maturity.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  current-state:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check state, catalog counts and truthful public copy
+        run: |
+          python -m unittest discover -s tests -p test_cs_maturity_snapshot.py -v
+          python -m unittest discover -s tests -p test_project_status_copy.py -v

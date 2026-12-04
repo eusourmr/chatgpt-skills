@@ -8,9 +8,15 @@ The preferred CS Navigator distribution paths are:
 
 See [Getting Started](GETTING_STARTED.md) for the canonical user guide.
 
-## Current qualified plugin
+## Current release and qualification boundary
 
-**CS Navigator 0.9.0 R2** is the qualified production package.
+**State reviewed 2026-12-04:** GitHub stable `0.17.0`; personal Web Labs `0.20.0-beta.9` installed and source verified 2026-11-26; isolated `0.20.0-beta.10` candidate merged with CI passed, not installed or host-qualified. Public directory approval/publication unverified. See [current state](CS_CURRENT_STATE.md).
+
+For the personal Web Labs update, use the verified package and existing private plugin identity, not a CLI export of one Skill. The isolated beta.10 build is test-only; do not upload as production.
+
+## Historical qualified 0.9.0 artifact
+
+**CS Navigator 0.9.0 R2** was a qualified historical package; its hash is retained solely for historical verification.
 
 Exact ZIP SHA-256:
 

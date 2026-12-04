@@ -13,6 +13,8 @@
 
 > **Private CS Navigator Labs Web — verified 26 Nov 2026:** [`0.20.0-beta.9`](https://chatgpt.com/plugins/plugins_6aee22530eb88191bed0e982d96d1218) is **installed in the personal ChatGPT account**. Source readback confirmed **21 files, six Skills, nine existing curation rules and the semantic-quality cycle CS-SQ-01**. The prior `0.20.0-beta.8` remains a rollback baseline. Source/package CI passed; **automatic routing and comparative task-quality improvements in independent new chats are not established**. The historical beta.4 HOST-03R evidence is separate. [Beta.9 installation checkpoint](docs/CS_BETA9_PLUGIN_INSTALL_2026-11-26.md). Historical HOST-03R reference: [`0.20.0-beta.4`](docs/CS_NAVIGATOR_ESTADO_E_CONTINUIDADE_2026-11-06.md).
 
+> **Development candidate (4 Dec 2026):** Web Labs `0.20.0-beta.10` is integrated as an isolated experiment ([PR #147](https://github.com/eusourmr/chatgpt-skills/pull/147)); reproducible build and four CI workflows passed. CS-WEB-01 extends four of the six existing Skills, with 237 upstream guide paths indexed and 16 guides sampled, not fully reviewed. It is **not installed or host-qualified**. The stable line and installed beta.9 remain unchanged. [Current state](docs/CS_CURRENT_STATE.md).
+
 **The curated skills catalog for the OpenAI ecosystem.** Unlike a flat community list, entries here are source-checked, categorized by use case, mapped to the open Agent Skills format, and separated by provenance: OpenAI-published, independently verified, or community-authored.
 
 [Português do Brasil](README.pt-BR.md) · [Getting Started](docs/GETTING_STARTED.md) · [Bundles](BUNDLES.md) · [Progress](PROGRESS.md) · [Roadmap](ROADMAP.md) · [Community](COMMUNITY.md)
