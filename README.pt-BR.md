@@ -1,5 +1,8 @@
 # ChatGPT Skills
 
+> **Community 0.21.0 — download público no GitHub:** edição portátil de seis Skills, sem app privado ou MCP obrigatório. Baixe o plugin completo ou os ZIPs individuais na [release](https://github.com/eusourmr/chatgpt-skills/releases/tag/cs-navigator-v0.21.0). Use apenas as opções de instalação disponíveis na conta. Distribuição GitHub não é aprovação no diretório OpenAI nem homologação de host. O núcleo 0.17.0 permanece como pacote legado separado; Web privada 0.21.0 preservada. [Installation / instalação](docs/INSTALL_COMMUNITY_0210.md).
+
+
 > **Web 0.21.0 — Natural Intelligence:** linha privada com versão estável, consolidando CS-SQ-01, CS-WEB-01 e CS-HUM-01 nas seis Skills existentes. 0.21.0 instalada e relida em 04/12/2026 (24 arquivos, seis Skills); beta.9 é rollback e beta.10 é checkpoint histórico. Esta sessão ainda retornou beta.9 na leitura direta da Skill; falta testar um novo chat. Homologação no host, ganho comparativo e aprovação pública ainda não comprovados. Veja [como usar](docs/CS_WEB_0210.md).
 
 
@@ -18,7 +21,7 @@ Um diretório selecionado e conferido de skills reutilizáveis e plugins orienta
 
 ## 🛡️ Linha atual de desenvolvimento
 
-**Release atual no GitHub:** **CS Navigator 0.17.0 — Learning & Academic Mastery**.
+**Release histórica do núcleo Evergreen no GitHub:** **CS Navigator 0.17.0 — Learning & Academic Mastery**.
 
 **Checkpoint histórico Web Labs `0.20.0-beta.9` (26/11/2026):** [Abrir plugin privado](https://chatgpt.com/plugins/plugins_6aee22530eb88191bed0e982d96d1218). A fonte foi conferida após a atualização: **21 arquivos, seis Skills, nove regras curatoriais anteriores e o novo ciclo CS-SQ-01**. A versão `0.20.0-beta.8` permanece como referência de rollback. O GitHub Actions aprovou a integridade do pacote; **roteamento automático e melhoria comparativa em novas conversas ainda exigem homologação independente**. [Checkpoint beta.9](docs/CS_BETA9_PLUGIN_INSTALL_2026-11-26.md). Evidência histórica HOST-03R da [`0.20.0-beta.4`](docs/CS_NAVIGATOR_ESTADO_E_CONTINUIDADE_2026-11-06.md).
 

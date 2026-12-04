@@ -1,11 +1,14 @@
 # Manutenção do Plugin CS Navigator
 
+> **Community 0.21.0 — download público no GitHub:** edição portátil de seis Skills, sem app privado ou MCP obrigatório. Baixe o plugin completo ou os ZIPs individuais na [release](https://github.com/eusourmr/chatgpt-skills/releases/tag/cs-navigator-v0.21.0). Use apenas as opções de instalação disponíveis na conta. Distribuição GitHub não é aprovação no diretório OpenAI nem homologação de host. O núcleo 0.17.0 permanece como pacote legado separado; Web privada 0.21.0 preservada. [Installation / instalação](INSTALL_COMMUNITY_0210.md).
+
+
 > **Web 0.21.0:** linha privada de consolidação, sem sufixo beta; mesma identidade e app Registry. 0.21.0 instalada e relida em 04/12/2026; beta.9 preservada para rollback. A sessão aberta ainda leu beta.9; ativação em novo chat pendente. A qualificação comportamental e distribuição pública são independentes. [0.21.0](CS_WEB_0210.md).
 
 
 > Candidato histórico (não atual): **CS Navigator 0.9.2 R3-final**. ZIP SHA-256: `890b4a7f8257021e2dedce10bce0abfa415ca4ebbed44de7966d5b90ca38117b`. A requalificação nativa ainda está pendente; publicação pública exige revisão, aprovação e publicação explícita pela OpenAI.
 
-**Estado revisado em 04/12/2026:** GitHub estável `0.17.0`; Web pessoal `0.21.0` instalada e fonte conferida em 04/12; `0.20.0-beta.9` rollback histórico verificado em 26/11 e `0.20.0-beta.10` experimento preservado. Ativação em novo chat e homologação pendentes. Aprovação/publicação no diretório público não verificadas. Veja [estado atual](CS_CURRENT_STATE.md).
+**Estado revisado em 04/12/2026:** núcleo Evergreen legado `0.17.0`; Web pessoal `0.21.0` instalada e fonte conferida em 04/12; `0.20.0-beta.9` rollback histórico verificado em 26/11 e `0.20.0-beta.10` experimento preservado. Ativação em novo chat e homologação pendentes. Aprovação/publicação no diretório público não verificadas. Veja [estado atual](CS_CURRENT_STATE.md).
 
 [English](PLUGIN_MAINTENANCE.md)
 

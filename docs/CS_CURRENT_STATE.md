@@ -1,5 +1,8 @@
 # CS Navigator — current state / estado atual
 
+> **Community 0.21.0 — public GitHub download:** the portable six-Skill edition has no private app binding or mandatory MCP. Download the complete plugin or individual curator/specialist Skill ZIPs from [Releases](https://github.com/eusourmr/chatgpt-skills/releases/tag/cs-navigator-v0.21.0); use only supported installation surfaces. GitHub distribution does not establish OpenAI directory approval or host qualification. The original 0.17.0 Evergreen Core is a separate legacy package; the private Web 0.21.0 remains unchanged. [Installation / instalação](INSTALL_COMMUNITY_0210.md).
+
+
 > **Web 0.21.0 — Natural Intelligence:** private stable-version track consolidates CS-SQ-01, CS-WEB-01 and CS-HUM-01 across the six existing Skills. 0.21.0 was installed and read back on 4 Dec 2026 (24 files, six Skills); beta.9 is the rollback baseline and beta.10 is a historical development checkpoint. This already-open session still returned beta.9 via the Skill reader; fresh-chat activation remains unverified. Host qualification, comparative benefit and public approval remain unverified. See [usage and release boundaries](CS_WEB_0210.md).
 
 
@@ -7,7 +10,8 @@
 
 | Dimensão | Estado confirmado | Limite |
 | --- | --- | --- |
-| GitHub produção | [0.17.0](https://github.com/eusourmr/chatgpt-skills/releases/tag/cs-navigator-v0.17.0), última release verificada pela API, publicada 11/10/2026 | Não prova publicação no diretório OpenAI |
+| Community 0.21.0 | Distribuição pública GitHub: plugin portátil e seis ZIPs de Skill, publicação via workflow após merge | Sem aprovação OpenAI ou homologação independente; sem app privado |
+| GitHub núcleo Evergreen legado | [0.17.0](https://github.com/eusourmr/chatgpt-skills/releases/tag/cs-navigator-v0.17.0), release histórica verificada pela API, publicada 11/10/2026 | Não prova publicação no diretório OpenAI |
 | CLI npm | 0.4.0, linha independente conforme metadados do projeto | Não instala automaticamente o plugin Web |
 | 0.18 RC3 | Candidata histórica com testes MCP CI | Não homologada no host |
 | Web Labs pessoal — rollback | 0.20.0-beta.9, instalação e 21 arquivos verificados em 26/11; substituída pela 0.21.0 em 04/12 | Esta sessão ainda devolveu beta.9 na leitura direta |
