@@ -4,6 +4,12 @@ All notable changes to ChatGPT Skills are documented here.
 
 **Current stable GitHub CS Navigator line: 0.17.0. Personal ChatGPT Web Labs plugin: 0.20.0-beta.9 (source verified 26 Nov 2026).** Public Plugin Directory availability is still pending. The `chatgpt-skills` npm CLI remains independently versioned at `0.4.0`.
 
+## Web 0.21.0 — Natural Intelligence — 2026-12-04
+
+- Private Web stable-version source integrates six Skills, CS-SQ-01, CS-WEB-01 and CS-HUM-01, based on Humanizer 4.0.0 (MIT).
+- Single-source deterministic builder, same plugin identity and app binding; conversational activation, status and deactivation; no global always-on claim.
+- Beta.9 and beta.10 preserved as history and rollback/regression; 0.17.0 remains separate GitHub production line. Account installation and host qualification require independent evidence. [Release and usage](docs/CS_WEB_0210.md).
+
 ## Web Labs 0.20.0-beta.10 — isolated candidate — 2026-12-04
 
 - CS-WEB-01: four specialist overlays, 237 pinned guide/reference paths, sample of 16 guides, six Skills preserved.
