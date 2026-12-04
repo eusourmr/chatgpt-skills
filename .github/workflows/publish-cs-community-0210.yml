@@ -1,0 +1,65 @@
+name: Validate and publish CS Navigator Community 0.21.0
+on:
+  pull_request:
+    paths:
+      - "plugins/cs-navigator-community/**"
+      - "scripts/build-cs-community.py"
+      - "docs/RELEASE_NOTES_0.21.0.md"
+      - ".agents/plugins/marketplace.json"
+      - ".github/workflows/publish-cs-community-0210.yml"
+  push:
+    branches: [main]
+    paths:
+      - "plugins/cs-navigator-community/**"
+      - "scripts/build-cs-community.py"
+      - "docs/RELEASE_NOTES_0.21.0.md"
+      - ".github/workflows/publish-cs-community-0210.yml"
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate portable packages and reproduce
+        run: |
+          python scripts/build-cs-community.py
+          cp -r dist/community-0.21.0 /tmp/community-first
+          python scripts/build-cs-community.py
+          diff -qr /tmp/community-first dist/community-0.21.0
+          (cd dist/community-0.21.0 && sha256sum -c SHA256SUMS.txt)
+          node scripts/validate-github-marketplace.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cs-navigator-community-0.21.0
+          path: dist/community-0.21.0/*
+          if-no-files-found: error
+  publish:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: cs-navigator-community-0.21.0
+          path: dist/community-0.21.0
+      - name: Publish immutable GitHub release with actual ZIP assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd dist/community-0.21.0
+          sha256sum -c SHA256SUMS.txt
+          TAG=cs-navigator-v0.21.0
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "Release already exists; refusing to overwrite immutable assets."
+            exit 1
+          fi
+          gh release create "$TAG" ./*.zip SHA256SUMS.txt --target "$GITHUB_SHA" --title "CS Navigator 0.21.0 — Natural Intelligence (Community)" --notes-file ../../docs/RELEASE_NOTES_0.21.0.md --latest
