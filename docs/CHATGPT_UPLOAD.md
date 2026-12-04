@@ -13,9 +13,9 @@ See [Getting Started](GETTING_STARTED.md) for the canonical user guide.
 
 ## Current release and qualification boundary
 
-**State reviewed 2026-12-04:** GitHub stable `0.17.0`; personal Web Labs `0.20.0-beta.9` installed and source verified 2026-11-26; isolated `0.20.0-beta.10` candidate merged with CI passed, not installed or host-qualified. Public directory approval/publication unverified. See [current state](CS_CURRENT_STATE.md).
+**State reviewed 2026-12-04:** GitHub stable `0.17.0`; personal Web `0.21.0` installed and source verified 2026-12-04; historical `0.20.0-beta.9` rollback verified 2026-11-26 and `0.20.0-beta.10` experiment preserved. Fresh-chat activation and host qualification remain unverified. Public directory approval/publication unverified. See [current state](CS_CURRENT_STATE.md).
 
-For the personal Web Labs update, use the verified package and existing private plugin identity, not a CLI export of one Skill. The isolated beta.10 build is test-only; do not upload as production.
+For the personal Web Labs update, use the verified package and existing private plugin identity, not a CLI export of one Skill. Use 0.21.0 for the private Web track; the beta.10 experiment is historical and not a production submission artifact.
 
 ## Historical qualified 0.9.0 artifact
 

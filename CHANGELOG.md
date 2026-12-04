@@ -2,7 +2,7 @@
 
 All notable changes to ChatGPT Skills are documented here.
 
-**Current stable GitHub CS Navigator line: 0.17.0. Personal ChatGPT Web Labs plugin: 0.20.0-beta.9 (source verified 26 Nov 2026).** Public Plugin Directory availability is still pending. The `chatgpt-skills` npm CLI remains independently versioned at `0.4.0`.
+**Current stable GitHub CS Navigator line: 0.17.0. Personal ChatGPT Web plugin: 0.21.0 (source verified 4 Dec 2026).** Public Plugin Directory availability is still pending. The `chatgpt-skills` npm CLI remains independently versioned at `0.4.0`.
 
 ## Web 0.21.0 — Natural Intelligence — 2026-12-04
 
@@ -15,7 +15,7 @@ All notable changes to ChatGPT Skills are documented here.
 - CS-WEB-01: four specialist overlays, 237 pinned guide/reference paths, sample of 16 guides, six Skills preserved.
 - [PR #147](https://github.com/eusourmr/chatgpt-skills/pull/147) merged as an experiment; [CI](https://github.com/eusourmr/chatgpt-skills/actions/runs/47343690966) passed reproducible build, checksum and package boundaries. No candidate installation or host qualification.
 - Current Registry status rechecked: 61 distributable metadata entries; snapshot verified, original publication commit unknown.
-- [Current state](docs/CS_CURRENT_STATE.md); beta.9 remains installed and stable 0.17.0 is unchanged.
+- [Current state](docs/CS_CURRENT_STATE.md); at the beta.10 checkpoint beta.9 was installed; since superseded by 0.21.0. Stable GitHub 0.17.0 unchanged.
 
 ## Web Labs 0.20.0-beta.9 — qualidade semântica integrada às seis Skills — 2026-11-26
 

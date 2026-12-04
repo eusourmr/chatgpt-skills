@@ -5,7 +5,7 @@
 
 ## GitHub release versus Plugin Directory
 
-**State reviewed 2026-12-04:** GitHub stable `0.17.0`; personal Web Labs `0.20.0-beta.9` installed and source verified 2026-11-26; isolated `0.20.0-beta.10` candidate merged with CI passed, not installed or host-qualified. Public directory approval/publication unverified. See [current state](CS_CURRENT_STATE.md). The earlier 0.15.0 private record and portal findings below are historical. A separate private 0.17.0 record was observed; neither that nor the current Web Labs proves a public directory listing.
+**State reviewed 2026-12-04:** GitHub stable `0.17.0`; personal Web `0.21.0` installed and source verified 2026-12-04; historical `0.20.0-beta.9` rollback verified 2026-11-26 and `0.20.0-beta.10` experiment preserved. Fresh-chat activation and host qualification remain unverified. Public directory approval/publication unverified. See [current state](CS_CURRENT_STATE.md). The earlier 0.15.0 private record and portal findings below are historical. A separate private 0.17.0 record was observed; neither that nor the current Web Labs proves a public directory listing.
 
 ## Historical portal state (last recorded observation; not rechecked on 4 Dec)
 
@@ -77,7 +77,7 @@ The remote Registry endpoint `https://chatgpt-skills.onrender.com/mcp` was deplo
 
 1. Verify the current portal requirements, domain verification and exact submission state.
 2. Freeze the exact submission artifact and complete applicable native semantic/permission tests and independent review; F3.1/CUR08 and PC-04 remain pending.
-3. Select a qualified release for submission; beta.10 is only a source/build candidate and not a public submission artifact.
+3. Select a qualified release for submission; the private Web 0.21.0 installation is not a qualified public submission artifact.
 4. Update the existing plugin only after explicit release decision, complete review, publish only if approved, and verify actual directory state.
 
 No new portal inspection, upload, approval or public release was performed on 4 Dec. Preserve historical findings and exclusions.
