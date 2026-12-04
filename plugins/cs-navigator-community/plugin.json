@@ -1,0 +1,41 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "cs-navigator-community",
+  "version": "0.21.0",
+  "description": "Six portable Skills for native-first curation, semantic quality, web guidance and natural communication.",
+  "author": {
+    "name": "ChatGPT Skills",
+    "url": "https://github.com/eusourmr/chatgpt-skills"
+  },
+  "homepage": "https://github.com/eusourmr/chatgpt-skills",
+  "repository": "https://github.com/eusourmr/chatgpt-skills",
+  "license": "MIT",
+  "keywords": [
+    "cs-navigator",
+    "curation",
+    "skills",
+    "natural-writing",
+    "web",
+    "native-first"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "CS Navigator — Community",
+        "shortDescription": "Curadoria de Skills e qualidade de respostas",
+        "longDescription": "Native-first capability curation, semantic quality, natural communication and specialist guidance. Six portable Skills; no account-specific app connection. Host compatibility and behavioral qualification remain separate.",
+        "developerName": "ChatGPT Skills",
+        "category": "Productivity",
+        "defaultPrompt": [
+          "Ativar CS Navigator",
+          "Use CS Navigator as my curator in this conversation."
+        ],
+        "websiteURL": "https://github.com/eusourmr/chatgpt-skills",
+        "supportURL": "https://github.com/eusourmr/chatgpt-skills/blob/main/docs/SUPPORT.md",
+        "privacyPolicyURL": "https://github.com/eusourmr/chatgpt-skills/blob/main/docs/PRIVACY.md",
+        "termsOfServiceURL": "https://github.com/eusourmr/chatgpt-skills/blob/main/docs/TERMS.md"
+      },
+      "onboardingSkill": "./skills/cs-navigator-community/SKILL.md"
+    }
+  }
+}

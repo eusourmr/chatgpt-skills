@@ -1,0 +1,17 @@
+{
+  "version": "0.21.0",
+  "plugin_name": "cs-navigator-community",
+  "source_track": "private Web 0.21.0 adapted for public portable distribution",
+  "skill_count": 6,
+  "private_app_binding": false,
+  "mcp_bundled": false,
+  "candidate_host_accepted": false,
+  "public_directory_approved": false,
+  "umnoo_integration": "disabled_not_integrated",
+  "methods": [
+    "CS-SQ-01",
+    "CS-WEB-01",
+    "CS-HUM-01"
+  ],
+  "hashes": "generated in distribution build"
+}

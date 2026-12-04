@@ -1,0 +1,3 @@
+# CS Navigator Community 0.21.0
+
+Public GitHub edition, MIT. Six Skills, CS-SQ-01, CS-WEB-01, CS-HUM-01. No private app binding or bundled MCP. Install the complete plugin ZIP only in a supported host; otherwise install the standalone curator Skill ZIP via Plugins > Skills > Add > Upload if available. Specialist ZIPs can be installed individually. Type Ativar CS Navigator in a new chat where it is available. The command alone does not install or guarantee use. No global interception, public OpenAI Directory approval or independent host qualification claimed. Registry discovery is optional and only if separately connected. See docs/INSTALL_COMMUNITY_0210.md in the repository.
