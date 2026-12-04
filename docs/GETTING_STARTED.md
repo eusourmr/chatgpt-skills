@@ -33,7 +33,7 @@
 - GitHub editorial catalog: 80 entries, including one collection. The quality catalog `catalog.json` has 79 tracked items.
 - 63 repository-authored core skills are design assets, not 63 host-executed skills.
 - Personal Web Labs `0.20.0-beta.9`: installed and source-verified; six Skills, nine curation rules plus CS-SQ-01. Beta.8 remains rollback; automatic host selection and output improvement still to be measured.
-- A private CS Navigator 0.17 plugin is recorded in account metadata, but this does not prove selection in any current chat.
+- Stable GitHub CS Navigator `0.17.0`; a separate historical private 0.17.0 plugin record is not proof of selection in a current chat.
 - 0.18 RC3: the MCP protocol integration passed in GitHub Actions; a CI/evaluation archive is **not** an installable plugin unless it includes a valid plugin package.
 - No public directory approval can be claimed without verified portal status.
 
