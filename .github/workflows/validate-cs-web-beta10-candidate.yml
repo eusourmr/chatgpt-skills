@@ -1,0 +1,56 @@
+name: Validate isolated CS Web beta.10 candidate
+on:
+  pull_request:
+    paths:
+      - "experiments/modern-web-guidance-beta10/**"
+      - "plugins/cs-navigator-web-labs-current/**"
+      - "scripts/build-cs-web-labs-current.py"
+      - ".github/workflows/validate-cs-web-beta10-candidate.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  candidate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate baseline and candidate independently
+        run: |
+          python scripts/build-cs-web-labs-current.py --output dist/baseline.zip
+          python experiments/modern-web-guidance-beta10/build.py --check
+          python experiments/modern-web-guidance-beta10/build.py --output dist/candidate.zip
+          python experiments/modern-web-guidance-beta10/build.py --output dist/candidate-second.zip
+          cmp dist/candidate.zip dist/candidate-second.zip
+          unzip -t dist/candidate.zip
+          (cd dist && sha256sum -c candidate.zip.sha256)
+      - name: Check release boundary and six-skill integrity
+        run: |
+          python - <<'PY'
+          import json, zipfile, hashlib
+          with zipfile.ZipFile("dist/baseline.zip") as a, zipfile.ZipFile("dist/candidate.zip") as b:
+              prefix = "cs-navigator-web-labs/"
+              meta = json.loads(b.read(prefix + "QUALIFICATION-MANIFEST.json"))
+              assert meta["version"] == "0.20.0-beta.10"
+              assert meta["candidate_host_accepted"] is False
+              assert meta["modern_web_guidance_host_cases_executed"] == 0
+              assert meta["umnoo_integration"] == "disabled_not_integrated"
+              assert len([n for n in b.namelist() if n.endswith("/SKILL.md")]) == 6
+              assert not any(n.endswith("/mcp.json") or n.endswith("/.mcp.json") for n in b.namelist())
+              assert a.read(prefix + ".app.json") == b.read(prefix + ".app.json")
+              for s in ("academic-writing-labs", "document-compliance-labs"):
+                  p = prefix + "skills/" + s + "/SKILL.md"
+                  assert a.read(p) == b.read(p)
+              for p, h in meta["files"].items():
+                  assert hashlib.sha256(b.read(prefix + p)).hexdigest() == h
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cs-navigator-web-labs-beta10-unqualified-candidate
+          path: |
+            dist/candidate.zip
+            dist/candidate.zip.sha256
+          if-no-files-found: error
