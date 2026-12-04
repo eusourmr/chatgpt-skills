@@ -1,6 +1,6 @@
 # CS-WEB-01 — candidate beta.10 / Alfa 0.10
 
-Date: 2026-12-04. Source review, not host-qualified. Base: beta.9, main commit b1a798d7f373d1b50abb49ae8331bb3f0572b935. Production 0.17.0, installed beta.9, Registry and UMNOO isolation remain unchanged.
+Date: 2026-12-04. Source review and reproducible build verified, not installed or host-qualified. Base: beta.9, main commit b1a798d7f373d1b50abb49ae8331bb3f0572b935. Production 0.17.0, installed beta.9, Registry and UMNOO isolation remain unchanged.
 
 ## Upstream and scope
 
@@ -31,4 +31,8 @@ Freeze exact candidate artifact and rubric before host trials. For comparisons k
 
 ## Alfa 0.10 reconciliation
 
-PR #145 semantic cycle; PR #146 installed beta.9 and source readback; Registry F3.2 provenance approved via #143; canonical builder F4.1 approved via #142. Issue #144 remains open. Existing roadmap summary has stale Registry publication wording in baseline; reconcile with immutable observed checkpoint without changing historical records. Pending: F3.1 twelve independent host cases, PC-04 isolated A/B, batch 01 behavior and 48 draft qualifications (zero promoted), third-party install/update/rollback, automatic personal update and public submission decision. Add WEB01–12 after candidate build; keep existing gates separate.
+PR #145 semantic cycle; PR #146 installed beta.9 and source readback; Registry F3.2 provenance approved via #143; canonical builder F4.1 approved via #142. Issue #144 remains open. Existing roadmap summary has stale Registry publication wording in baseline; reconcile with immutable observed checkpoint without changing historical records. Pending: F3.1 twelve independent host cases, PC-04 isolated A/B, batch 01 behavior and 48 draft qualifications (zero promoted), third-party install/update/rollback, automatic personal update and public submission decision. The candidate build has passed; run WEB01–12 only with a frozen exact candidate and independent host evidence. Keep existing gates separate.
+
+## Verified build checkpoint — 2026-12-04
+
+PR #147 merged as an isolated experiment, commit `4bfbbdddbc397618d0462b2f8863dd67d33953c2`. Four workflows succeeded at exact PR head `e308ee4c274c047cecefc4fab95d94cf87f7c390`. [Candidate workflow](https://github.com/eusourmr/chatgpt-skills/actions/runs/47343690966) verified baseline/candidate build, deterministic ZIP reproduction, archive integrity, SHA-256, six Skills, app binding, two untouched specialist files, and manifest hashes. Actions artifact 15846941830 was present; outer Actions digest is not the internal candidate ZIP digest. No new host or installation evidence. [Current state](../../docs/CS_CURRENT_STATE.md).
