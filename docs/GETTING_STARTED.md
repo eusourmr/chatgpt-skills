@@ -2,7 +2,9 @@
 
 > **Personal Web Labs plugin installed (2026-11-26):** [`0.20.0-beta.9`](https://chatgpt.com/plugins/plugins_6aee22530eb88191bed0e982d96d1218) source verified after update (21 files; six Skills; semantic-quality cycle CS-SQ-01). The prior `0.20.0-beta.8` is the rollback baseline. **Automatic skill routing and comparative benefit remain unverified.** The beta.4 HOST-03R skill read and Registry invocation are separate historical evidence. [Checkpoint](CS_BETA9_PLUGIN_INSTALL_2026-11-26.md). Historical [`0.20.0-beta.4`](CS_NAVIGATOR_ESTADO_E_CONTINUIDADE_2026-11-06.md).
 
-**Operational guidance baseline reviewed 2026-11-06; private Web Labs status refreshed 2026-11-26.** This is an operating guide, not a claim of public availability.
+> **Development candidate (4 Dec 2026):** Web Labs `0.20.0-beta.10` is integrated as an isolated experiment ([PR #147](https://github.com/eusourmr/chatgpt-skills/pull/147)); reproducible build and four CI workflows passed. CS-WEB-01 extends four of the six existing Skills, with 237 upstream guide paths indexed and 16 guides sampled, not fully reviewed. It is **not installed or host-qualified**. The stable line and installed beta.9 remain unchanged. [Current state](CS_CURRENT_STATE.md). Use the installed beta.9 for routine private use; beta.10 is not an installation recommendation.
+
+**Operational guidance baseline reviewed 2026-11-06; private Web Labs installation verified 2026-11-26; repository state reviewed 2026-12-04.** This is an operating guide, not a claim of public availability.
 
 ## Start with the job, not the folder
 - For ordinary tasks, use native ChatGPT; no skill installation is required.

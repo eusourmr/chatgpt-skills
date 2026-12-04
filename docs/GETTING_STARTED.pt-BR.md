@@ -1,10 +1,12 @@
 # CS Navigator — Como usar no ChatGPT, Codex e no repositório
 
-**Revisão operacional inicial:** 06/11/2026. **Estado do Web Labs atualizado:** 26/11/2026. Guia operacional, não anúncio de publicação pública.
+**Revisão operacional inicial:** 06/11/2026. **Instalação verificada:** 26/11/2026. **Estado do repositório revisado:** 04/12/2026. Guia operacional, não anúncio de publicação pública.
 
 ## Comece pelo problema, não pela pasta
 
 > **Web Labs privada instalada (26/11/2026):** [`0.20.0-beta.9`](https://chatgpt.com/plugins/plugins_6aee22530eb88191bed0e982d96d1218), com 21 arquivos, seis Skills e CS-SQ-01 confirmados após atualização. A versão `0.20.0-beta.8` permanece como rollback. **Roteamento automático e ganho comparativo em conversas novas ainda não homologados.** [Checkpoint](CS_BETA9_PLUGIN_INSTALL_2026-11-26.md). Marco histórico HOST-03R: [`0.20.0-beta.4`](CS_NAVIGATOR_ESTADO_E_CONTINUIDADE_2026-11-06.md).
+
+> **Candidata de desenvolvimento (04/12/2026):** Web Labs `0.20.0-beta.10` integrada como experimento isolado ([PR #147](https://github.com/eusourmr/chatgpt-skills/pull/147)); build reproduzível e quatro workflows CI aprovados. CS-WEB-01 amplia quatro das seis Skills, com 237 caminhos de referência indexados e 16 guias examinados por amostragem, não integralmente. **Não instalada nem homologada no host.** A linha estável e a beta.9 instalada permanecem intactas. [Estado atual](CS_CURRENT_STATE.md). Use a beta.9 instalada; a candidata não é recomendação de instalação.
 
 - Para uma tarefa simples, use o ChatGPT normalmente. **Não é necessário instalar uma skill** para perguntar, escrever, criar ou analisar com os recursos nativos.
 - Para um workflow reutilizável, verifique se há uma skill **disponibilizada pela interface** ou um plugin que realmente a contenha. Use o seletor `@` quando ele aparecer ou siga a invocação suportada pelo seu host.
