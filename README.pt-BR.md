@@ -1,5 +1,8 @@
 # ChatGPT Skills
 
+> **Web 0.21.0 — Natural Intelligence:** linha privada com versão estável, consolidando CS-SQ-01, CS-WEB-01 e CS-HUM-01 nas seis Skills existentes. Beta.9 é a última instalação comprovada até leitura posterior da 0.21.0; beta.10 é checkpoint histórico. Homologação no host, ganho comparativo e aprovação pública ainda não comprovados. Veja [como usar](docs/CS_WEB_0210.md).
+
+
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 [![Validar catálogo](https://github.com/eusourmr/chatgpt-skills/actions/workflows/validate.yml/badge.svg)](https://github.com/eusourmr/chatgpt-skills/actions/workflows/validate.yml)
 [![npm](https://img.shields.io/npm/v/chatgpt-skills.svg)](https://www.npmjs.com/package/chatgpt-skills)

@@ -1,5 +1,8 @@
 # CS Navigator — current state / estado atual
 
+> **Web 0.21.0 — Natural Intelligence:** private stable-version track consolidates CS-SQ-01, CS-WEB-01 and CS-HUM-01 across the six existing Skills. Beta.9 remains the last verified account installation until an explicit readback of 0.21.0; beta.10 is a historical development checkpoint. Host qualification, comparative benefit and public approval remain unverified. See [usage and release boundaries](CS_WEB_0210.md).
+
+
 **Revisão:** 04/12/2026. Este documento é o ponto de referência ativo; notas datadas, manifests de release e evidências históricas permanecem imutáveis. Não confundir qualidade editorial, fonte, CI, instalação, leitura no host, execução e resultado real.
 
 | Dimensão | Estado confirmado | Limite |
@@ -8,7 +11,8 @@
 | CLI npm | 0.4.0, linha independente conforme metadados do projeto | Não instala automaticamente o plugin Web |
 | 0.18 RC3 | Candidata histórica com testes MCP CI | Não homologada no host |
 | Web Labs pessoal | 0.20.0-beta.9, instalação e 21 arquivos verificados em 26/11; seis Skills e nove regras, CS-SQ-01 | Sem roteamento automático independente nem benefício A/B comprovado |
-| Web Labs candidata | 0.20.0-beta.10, experimento isolado na main via [PR #147](https://github.com/eusourmr/chatgpt-skills/pull/147), merge 4bfbbdddbc397618d0462b2f8863dd67d33953c2 | Não instalada; 0 casos WEB de host executados |
+| Web 0.21.0 | Fonte de consolidação da linha privada, seis Skills e CS-HUM-01, versão sem sufixo beta | Instalação e homologação dependem de recibos próprios; 0.17.0 permanece linha GitHub de produção |
+| Web Labs histórica | 0.20.0-beta.10, experimento isolado na main via [PR #147](https://github.com/eusourmr/chatgpt-skills/pull/147), merge 4bfbbdddbc397618d0462b2f8863dd67d33953c2 | Não instalada; 0 casos WEB de host executados |
 | CI beta.10 | Quatro workflows concluídos com sucesso no head e308ee4c274c047cecefc4fab95d94cf87f7c390; [build e artefato](https://github.com/eusourmr/chatgpt-skills/actions/runs/47343690966) | Hash do artefato externo do Actions não é hash do ZIP interno; não inferir homologação |
 | Registry | Chamada real registry_status em 04/12: 61 capacidades distribuíveis, publicação declarada 11/10/2026, snapshot revisado em 23/11 | Metadados somente leitura; não significa 61 capacidades instaladas |
 | Catálogo | 79 itens de qualidade, 80 editoriais (uma coleção), 63 autorais, 48 rascunhos | Sem promoção de rascunhos por contagem |
@@ -21,6 +25,7 @@ Em 04/12/2026, a resposta conectada confirmou `source_commit=946723c75683021ab5e
 [Experimento beta.10](../experiments/modern-web-guidance-beta10/README.md), licença upstream Apache-2.0, commit fixado 9eb7c2884b645e85d6da1731fcaa96f5146f01a6. Inventário de 237 guias/referências; duas entradas de Skill e trechos de 16 guias examinados. Síntese própria, quatro especialistas ampliados, duas Skills inalteradas, sem nova dependência, permissão ou Registry. O índice não equivale à leitura integral. CI verificou build determinístico, checksum, seis Skills e vínculo de app preservado. A fonte canônica beta.9 continua em `plugins/cs-navigator-web-labs-current`; o experimento gera candidata separada. Artefato Actions ID 15846941830 (digest externo sha256:c067bac6a244f4f1d8f3bbc1b3d4a35fa018302032664019975f78b6476c684b).
 
 ## Portões abertos
+- P0 Web 0.21.0: build, atualização privada e leitura posterior; WEB01–12 e HUM01–12 ainda sem execução no host. [Modo de uso](CS_WEB_0210.md).
 - P0 F3.1/CUR08: doze casos em sessões independentes, inventário e leitura reais; congelar versão alvo antes da execução.
 - P0 PC-04: controle sem CS, tratamento isolado, mesmos prompts/modelo/configuração e revisão independente; [issue #144](https://github.com/eusourmr/chatgpt-skills/issues/144).
 - P0 WEB01–12: qualificar a candidata antes de promoção; instalação privada e leitura posterior são evidências distintas.

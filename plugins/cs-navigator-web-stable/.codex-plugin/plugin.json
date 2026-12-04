@@ -1,0 +1,40 @@
+{
+  "apps": "./.app.json",
+  "interface": {
+    "capabilities": [],
+    "category": "Productivity",
+    "defaultPrompt": "Responda diretamente. Compreenda a intenção e o contexto, execute com o menor método suficiente, confira fidelidade, fatos e riscos quando necessário e corrija somente falhas identificadas. Não invente fontes, permissões, testes ou resultados de ferramentas.",
+    "developerName": "Ricardo Rocha",
+    "displayName": "CS Navigator Labs Web",
+    "longDescription": "CS Navigator Labs Web: seis Skills e Registry; revisão semântica proporcional para tarefas reais, sem reivindicar testes de host ainda pendentes.",
+    "shortDescription": "Curadoria e qualidade semântica verificável"
+  },
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/cs-navigator-labs/SKILL.md"
+    }
+  },
+  "name": "cs-navigator-web-labs",
+  "version": "0.21.0",
+  "description": "Variante web de validação do CS Navigator Labs: seis skills e app Registry conectado; sem MCP portátil para evitar classificação como desktop only.",
+  "author": {
+    "name": "Ricardo Rocha",
+    "email": "ricardo.rocha@meuapoio.com"
+  },
+  "keywords": [
+    "skills",
+    "curadoria",
+    "ux",
+    "engenharia",
+    "abnt",
+    "portugues",
+    "cs navigator",
+    "naturalidade",
+    "qualidade textual",
+    "web"
+  ],
+  "homepage": "https://github.com/eusourmr/chatgpt-skills",
+  "repository": "https://github.com/eusourmr/chatgpt-skills",
+  "license": "MIT",
+  "skills": "./skills"
+}

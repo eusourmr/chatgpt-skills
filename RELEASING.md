@@ -1,5 +1,8 @@
 # Releasing ChatGPT Skills
 
+> **Web 0.21.0:** private stable-version consolidation with existing identity and Registry app. Beta.9 is the last confirmed installation until a new receipt. Host qualification and public distribution remain independent. [0.21.0](docs/CS_WEB_0210.md).
+
+
 This repository has **two independent release lines**:
 
 1. the `chatgpt-skills` CLI/npm package;

@@ -1,0 +1,3 @@
+# CS Navigator 0.21.0 — Natural Intelligence
+
+Private Web stable-version track, six Skills, CS-SQ-01 + CS-WEB-01 + CS-HUM-01. Technical slug, app binding, original presentation and default prompt preserved to update the existing account plugin. Stable identifier does not certify host behavior. Select the installed plugin via @ or + when available, then say `Ativar CS Navigator`. This sets a conversational preference, not global activation or an always-on hook. `Status CS Navigator` reports evidence; `Desativar CS Navigator` ends the preference. Native-first and least privilege remain mandatory. See repository docs/CS_CURRENT_STATE.md and docs/CS_WEB_0210.md. Beta.9 and beta.10 sources are preserved for rollback/reproducibility. No UMNOO integration.

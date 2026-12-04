@@ -1,5 +1,8 @@
 # GitHub distribution — CS Navigator
 
+> **Web 0.21.0:** private stable-version consolidation with existing identity and Registry app. Beta.9 is the last confirmed installation until a new receipt. Host qualification and public distribution remain independent. [0.21.0](CS_WEB_0210.md).
+
+
 GitHub marketplace import is the managed-workspace distribution path for **CS Navigator**. It is separate from OpenAI's universal public plugin directory.
 
 For ordinary users, see [Getting Started](GETTING_STARTED.md).

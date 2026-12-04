@@ -1,5 +1,8 @@
 # CS Navigator — Como usar no ChatGPT, Codex e no repositório
 
+> **Web 0.21.0 — Natural Intelligence:** linha privada com versão estável, consolidando CS-SQ-01, CS-WEB-01 e CS-HUM-01 nas seis Skills existentes. Beta.9 é a última instalação comprovada até leitura posterior da 0.21.0; beta.10 é checkpoint histórico. Homologação no host, ganho comparativo e aprovação pública ainda não comprovados. Veja [como usar](CS_WEB_0210.md).
+
+
 **Revisão operacional inicial:** 06/11/2026. **Instalação verificada:** 26/11/2026. **Estado do repositório revisado:** 04/12/2026. Guia operacional, não anúncio de publicação pública.
 
 ## Comece pelo problema, não pela pasta

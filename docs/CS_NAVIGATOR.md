@@ -1,5 +1,8 @@
 # CS Navigator
 
+> **Web 0.21.0:** private stable-version consolidation with existing identity and Registry app. Beta.9 is the last confirmed installation until a new receipt. Host qualification and public distribution remain independent. [0.21.0](CS_WEB_0210.md).
+
+
 **CS Navigator** is the public product name. `cs-navigator` is the preserved technical router ID. The Navigator is the ChatGPT Skills (CS) capability router that combines **Chat-Native First** with independent trust/evidence context.
 
 For installation and first use, see [Getting Started](GETTING_STARTED.md).

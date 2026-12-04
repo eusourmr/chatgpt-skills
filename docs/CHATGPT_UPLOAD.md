@@ -1,5 +1,8 @@
 # ChatGPT ZIP Upload / Export Path
 
+> **Web 0.21.0:** private stable-version consolidation with existing identity and Registry app. Beta.9 is the last confirmed installation until a new receipt. Host qualification and public distribution remain independent. [0.21.0](CS_WEB_0210.md).
+
+
 The preferred CS Navigator distribution paths are:
 
 1. **public OpenAI Plugin Directory**, when the plugin is publicly published;
