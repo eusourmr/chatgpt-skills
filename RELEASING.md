@@ -1,6 +1,6 @@
 # Releasing ChatGPT Skills
 
-> **Web 0.21.0:** private stable-version consolidation with existing identity and Registry app. Beta.9 is the last confirmed installation until a new receipt. Host qualification and public distribution remain independent. [0.21.0](docs/CS_WEB_0210.md).
+> **Web 0.21.0:** private stable-version consolidation with existing identity and Registry app. 0.21.0 installed and read back 4 Dec 2026; beta.9 retained for rollback. The already-open session still read beta.9; fresh-chat activation remains unverified. Host qualification and public distribution remain independent. [0.21.0](docs/CS_WEB_0210.md).
 
 
 This repository has **two independent release lines**:

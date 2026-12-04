@@ -1,6 +1,6 @@
 # CS Navigator Plugin Maintenance
 
-> **Web 0.21.0:** private stable-version consolidation with existing identity and Registry app. Beta.9 is the last confirmed installation until a new receipt. Host qualification and public distribution remain independent. [0.21.0](CS_WEB_0210.md).
+> **Web 0.21.0:** private stable-version consolidation with existing identity and Registry app. 0.21.0 installed and read back 4 Dec 2026; beta.9 retained for rollback. The already-open session still read beta.9; fresh-chat activation remains unverified. Host qualification and public distribution remain independent. [0.21.0](CS_WEB_0210.md).
 
 
 > Historical candidate (not current): **CS Navigator 0.9.2 R3-final**. ZIP SHA-256: `890b4a7f8257021e2dedce10bce0abfa415ca4ebbed44de7966d5b90ca38117b`. Native requalification is still pending; public-directory publication requires OpenAI review, approval, and explicit publication.

@@ -1,6 +1,6 @@
 # Manutenção do Plugin CS Navigator
 
-> **Web 0.21.0:** linha privada de consolidação, sem sufixo beta; mesma identidade e app Registry. A instalação beta.9 permanece a última comprovada até novo recibo. A qualificação comportamental e distribuição pública são independentes. [0.21.0](CS_WEB_0210.md).
+> **Web 0.21.0:** linha privada de consolidação, sem sufixo beta; mesma identidade e app Registry. 0.21.0 instalada e relida em 04/12/2026; beta.9 preservada para rollback. A sessão aberta ainda leu beta.9; ativação em novo chat pendente. A qualificação comportamental e distribuição pública são independentes. [0.21.0](CS_WEB_0210.md).
 
 
 > Candidato histórico (não atual): **CS Navigator 0.9.2 R3-final**. ZIP SHA-256: `890b4a7f8257021e2dedce10bce0abfa415ca4ebbed44de7966d5b90ca38117b`. A requalificação nativa ainda está pendente; publicação pública exige revisão, aprovação e publicação explícita pela OpenAI.
