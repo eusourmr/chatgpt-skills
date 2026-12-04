@@ -6,6 +6,10 @@ For ordinary users, see [Getting Started](GETTING_STARTED.md).
 
 ## Current release
 
+**State reviewed 2026-12-04:** GitHub stable `0.17.0`; personal Web Labs `0.20.0-beta.9` installed and source verified 2026-11-26; isolated `0.20.0-beta.10` candidate merged with CI passed, not installed or host-qualified. Public directory approval/publication unverified. See [current state](CS_CURRENT_STATE.md).
+
+## Historical 0.9.0 package checkpoint (not current)
+
 - public name: **CS Navigator**
 - technical slug: `cs-navigator`
 - version: **0.9.0**
@@ -25,7 +29,7 @@ GitHub repository
   -> managed ChatGPT workspace marketplace
 ```
 
-The core package is skills-only. It does not require an MCP server, API key, external authentication, or third-party gateway.
+The 0.17.0 Evergreen Core uses skills plus a deployed read-only Registry MCP for metadata discovery; native answers can operate without it. Web Labs uses a separate private app binding. Do not confuse marketplace sync with personal Web Labs installation.
 
 ## Import in a managed ChatGPT workspace
 
@@ -37,7 +41,7 @@ For a workspace administrator:
    - Repository: `https://github.com/eusourmr/chatgpt-skills`
    - Path: leave empty
 4. Choose the source ref deliberately:
-   - a stable 0.9 release tag for production;
+   - the stable `cs-navigator-v0.17.0` release tag for production, subject to host support and qualification;
    - a full commit SHA for exact immutability;
    - `main` only when you intentionally want current development.
 5. Import the marketplace.

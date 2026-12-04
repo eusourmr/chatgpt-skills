@@ -7,16 +7,17 @@ This repository has **two independent release lines**:
 
 Never infer one version from the other.
 
-Current reference point (2026-10-11):
+Current reference point (2026-12-04):
 
 - CLI/npm: `0.4.0` (independent version line);
 - GitHub CS Navigator release: `0.17.0 — Learning & Academic Mastery`;
-- private ChatGPT plugin: `0.17.0`, installed with the six-skill Evergreen Core;
-- read-only registry MCP: `https://chatgpt-skills.onrender.com/mcp`, four tools smoke-tested in MCP Inspector;
-- OpenAI public Plugin Directory: **not published / not approved**;
+- historical private `0.17.0` record; active personal Web Labs `0.20.0-beta.9`, installed and source-verified 2026-11-26;
+- isolated Web Labs `0.20.0-beta.10` candidate merged, four CI workflows passed, not installed or host-qualified;
+- read-only registry MCP: `https://chatgpt-skills.onrender.com/mcp`, four tools smoke-tested in MCP Inspector, live status rechecked 4 Dec (61 entries, pinned snapshot; original publication commit unknown);
+- OpenAI public Plugin Directory: **approval/publication unverified in this review**;
 - remaining release gate: qualify real plugin behavior inside ChatGPT, complete review prerequisites and obtain directory approval.
 
-The older 0.7.x release instructions and evidence remain historical; never treat old qualification as evidence for 0.17.0.
+See [current state](docs/CS_CURRENT_STATE.md). The older 0.7.x release instructions and evidence remain historical; never treat old qualification as evidence for 0.17.0.
 
 For the permanent plugin update checklist, read [docs/PLUGIN_MAINTENANCE.md](docs/PLUGIN_MAINTENANCE.md).
 
