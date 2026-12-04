@@ -1,6 +1,6 @@
 # ChatGPT Skills
 
-> **Web 0.21.0 — Natural Intelligence:** private stable-version track consolidates CS-SQ-01, CS-WEB-01 and CS-HUM-01 across the six existing Skills. Beta.9 remains the last verified account installation until an explicit readback of 0.21.0; beta.10 is a historical development checkpoint. Host qualification, comparative benefit and public approval remain unverified. See [usage and release boundaries](docs/CS_WEB_0210.md).
+> **Web 0.21.0 — Natural Intelligence:** private stable-version track consolidates CS-SQ-01, CS-WEB-01 and CS-HUM-01 across the six existing Skills. 0.21.0 was installed and read back on 4 Dec 2026 (24 files, six Skills); beta.9 is the rollback baseline and beta.10 is a historical development checkpoint. This already-open session still returned beta.9 via the Skill reader; fresh-chat activation remains unverified. Host qualification, comparative benefit and public approval remain unverified. See [usage and release boundaries](docs/CS_WEB_0210.md).
 
 
 <img width="1774" height="887" alt="banner" src="https://github.com/user-attachments/assets/108b98b3-1c3d-4cc1-8daa-a71abf0debf9" />

@@ -8,7 +8,7 @@ All notable changes to ChatGPT Skills are documented here.
 
 - Private Web stable-version source integrates six Skills, CS-SQ-01, CS-WEB-01 and CS-HUM-01, based on Humanizer 4.0.0 (MIT).
 - Single-source deterministic builder, same plugin identity and app binding; conversational activation, status and deactivation; no global always-on claim.
-- Beta.9 and beta.10 preserved as history and rollback/regression; 0.17.0 remains separate GitHub production line. Account installation and host qualification require independent evidence. [Release and usage](docs/CS_WEB_0210.md).
+- Beta.9 and beta.10 preserved as history and rollback/regression; 0.17.0 remains separate GitHub production line. Installed privately 4 Dec: 24 files, six Skills read back; current session still returned beta.9. Host behavior remains unverified. [Release and usage](docs/CS_WEB_0210.md).
 
 ## Web Labs 0.20.0-beta.10 — isolated candidate — 2026-12-04
 

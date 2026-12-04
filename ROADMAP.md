@@ -1,6 +1,6 @@
 # CS Navigator — active roadmap
 
-> **Web 0.21.0 — Natural Intelligence:** private stable-version track consolidates CS-SQ-01, CS-WEB-01 and CS-HUM-01 across the six existing Skills. Beta.9 remains the last verified account installation until an explicit readback of 0.21.0; beta.10 is a historical development checkpoint. Host qualification, comparative benefit and public approval remain unverified. See [usage and release boundaries](docs/CS_WEB_0210.md).
+> **Web 0.21.0 — Natural Intelligence:** private stable-version track consolidates CS-SQ-01, CS-WEB-01 and CS-HUM-01 across the six existing Skills. 0.21.0 was installed and read back on 4 Dec 2026 (24 files, six Skills); beta.9 is the rollback baseline and beta.10 is a historical development checkpoint. This already-open session still returned beta.9 via the Skill reader; fresh-chat activation remains unverified. Host qualification, comparative benefit and public approval remain unverified. See [usage and release boundaries](docs/CS_WEB_0210.md).
 
 
 Phase 3 baseline reviewed on **2026-11-06**, starting from `main` at `df4e7e4` (merged PR #130). Current personal plugin installation verified on **2026-11-26**; repository and live Registry reviewed **2026-12-04**. See [current state](docs/CS_CURRENT_STATE.md); earlier milestones below are historical.
@@ -42,7 +42,7 @@ outcome are distinct evidence states. A CI pass does not merge these states.
 | --- | --- | --- | --- |
 | P0 | **F3.1 — minimal and substantive routing.** ROUTE-01 stays native; ROUTE-02 reads and applies the appropriate specialist. Preserve negative cases and complete task traces. | Reviewed host receipts, response and executed regressions; count unnecessary calls. Separate development rehearsals from host trials. | HOST-03R already closed; no reconnection work |
 | Verified scope | **F3.2 — snapshot provenance.** Live commit/blob pin confirmed 23 Nov and 04 Dec; original publication commit remains unknown. | Preserve immutable manifest and fail-closed drift tests; do not backfill invented historical provenance. | Monitor drift; preserve production interfaces |
-| P0 | **Web 0.21.0 — CS-WEB-01 and CS-HUM-01.** Consolidate beta.10 and natural communication, freeze exact bytes, install/read back privately, then run WEB01–12 and HUM01–12. | Independent host receipts and outcomes; no unsupported compatibility or efficacy claims. | [Release and use](docs/CS_WEB_0210.md); F3.1/PC-04 remain separate |
+| P0 | **Web 0.21.0 — CS-WEB-01 and CS-HUM-01.** Consolidate beta.10 and natural communication, build and private installation/readback complete; confirm fresh-chat version, then run WEB01–12 and HUM01–12. | Independent host receipts and outcomes; no unsupported compatibility or efficacy claims. | [Release and use](docs/CS_WEB_0210.md); F3.1/PC-04 remain separate |
 | P1 | **F3.3 — small draft batches.** Begin with `capability-preferences`, `context-continuity-manager`, `decision-stop-rule`; inspect duplication and activation boundaries. | Per-skill positive, non-activation, adversarial and permission cases; corrected failures retested against exact bytes; human release decision. | Source review first; excluded healthcare skills stay excluded |
 | P1 | **F3.4 — value and usability.** Evaluate engineering, PT-BR editing and academic writing; observe a new person installing and completing a task. | Frozen rubric, outcomes and friction recorded. A/B only with a separate CS-free control and comparable settings; otherwise descriptive findings. | Available test environments and participant agreement; no private-data telemetry by default |
 | P2 | **F4 — sustainable distribution.** Choose one primary supported Web path, maintain versioned updates and recovery, then decide on public submission. | Third-party install/update/rollback evidence, exact release artifact, permissions/privacy review and explicit publication decision. Claim approval only after actual approval. | F3 evidence and operational ownership |
@@ -167,3 +167,7 @@ CS-WEB-01 integrado na main como experimento isolado via PR #147. Build determin
 ## 04/12/2026 — Web 0.21.0 Natural Intelligence
 
 Close beta development as history; private stable-version source is separate from the 0.17.0 GitHub production line. Humanizer 4.0.0 reviewed, six profiles, naturalness and semantic fidelity, explicit conversational mode without guaranteed global hooks. Retain all host gates and rollback. See [release guide](docs/CS_WEB_0210.md).
+
+### Instalação 0.21.0 — 04/12/2026
+
+PR #149 mesclada, 11/11 workflows aprovados, ZIP verificado, plugin pessoal atualizado e 24 arquivos relidos. A sessão atual ainda retorna beta.9 via Skill reader; novo chat e testes independentes permanecem pendentes. Veja [estado atual](docs/CS_CURRENT_STATE.md).
