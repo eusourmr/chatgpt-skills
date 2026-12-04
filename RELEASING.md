@@ -1,6 +1,6 @@
 # Releasing ChatGPT Skills
 
-> **Web 0.21.0:** private stable-version consolidation with existing identity and Registry app. Beta.9 is the last confirmed installation until a new receipt. Host qualification and public distribution remain independent. [0.21.0](docs/CS_WEB_0210.md).
+> **Web 0.21.0:** private stable-version consolidation with existing identity and Registry app. 0.21.0 installed and read back 4 Dec 2026; beta.9 retained for rollback. The already-open session still read beta.9; fresh-chat activation remains unverified. Host qualification and public distribution remain independent. [0.21.0](docs/CS_WEB_0210.md).
 
 
 This repository has **two independent release lines**:
@@ -14,8 +14,8 @@ Current reference point (2026-12-04):
 
 - CLI/npm: `0.4.0` (independent version line);
 - GitHub CS Navigator release: `0.17.0 — Learning & Academic Mastery`;
-- historical private `0.17.0` record; active personal Web Labs `0.20.0-beta.9`, installed and source-verified 2026-11-26;
-- isolated Web Labs `0.20.0-beta.10` candidate merged, four CI workflows passed, not installed or host-qualified;
+- historical private `0.17.0` record; active personal Web `0.21.0`, installed and source-verified 2026-12-04; historical `0.20.0-beta.9` installed and verified 2026-11-26;
+- historical isolated Web Labs `0.20.0-beta.10` candidate merged, four CI workflows passed, not installed or host-qualified;
 - read-only registry MCP: `https://chatgpt-skills.onrender.com/mcp`, four tools smoke-tested in MCP Inspector, live status rechecked 4 Dec (61 entries, pinned snapshot; original publication commit unknown);
 - OpenAI public Plugin Directory: **approval/publication unverified in this review**;
 - remaining release gate: qualify real plugin behavior inside ChatGPT, complete review prerequisites and obtain directory approval.

@@ -1,6 +1,6 @@
 # ChatGPT Skills
 
-> **Web 0.21.0 — Natural Intelligence:** private stable-version track consolidates CS-SQ-01, CS-WEB-01 and CS-HUM-01 across the six existing Skills. Beta.9 remains the last verified account installation until an explicit readback of 0.21.0; beta.10 is a historical development checkpoint. Host qualification, comparative benefit and public approval remain unverified. See [usage and release boundaries](docs/CS_WEB_0210.md).
+> **Web 0.21.0 — Natural Intelligence:** private stable-version track consolidates CS-SQ-01, CS-WEB-01 and CS-HUM-01 across the six existing Skills. 0.21.0 was installed and read back on 4 Dec 2026 (24 files, six Skills); beta.9 is the rollback baseline and beta.10 is a historical development checkpoint. This already-open session still returned beta.9 via the Skill reader; fresh-chat activation remains unverified. Host qualification, comparative benefit and public approval remain unverified. See [usage and release boundaries](docs/CS_WEB_0210.md).
 
 
 <img width="1774" height="887" alt="banner" src="https://github.com/user-attachments/assets/108b98b3-1c3d-4cc1-8daa-a71abf0debf9" />
@@ -14,9 +14,9 @@
 
 > **CS Navigator é o canivete suíço para quem quer usar o ChatGPT ao máximo.** A practical curation layer that selects the smallest useful path between native ChatGPT, available specialist Skills and authorized connected tools. It does not magically install every capability in the catalog or activate tools without host permission.
 
-> **Private CS Navigator Labs Web — verified 26 Nov 2026:** [`0.20.0-beta.9`](https://chatgpt.com/plugins/plugins_6aee22530eb88191bed0e982d96d1218) is **installed in the personal ChatGPT account**. Source readback confirmed **21 files, six Skills, nine existing curation rules and the semantic-quality cycle CS-SQ-01**. The prior `0.20.0-beta.8` remains a rollback baseline. Source/package CI passed; **automatic routing and comparative task-quality improvements in independent new chats are not established**. The historical beta.4 HOST-03R evidence is separate. [Beta.9 installation checkpoint](docs/CS_BETA9_PLUGIN_INSTALL_2026-11-26.md). Historical HOST-03R reference: [`0.20.0-beta.4`](docs/CS_NAVIGATOR_ESTADO_E_CONTINUIDADE_2026-11-06.md).
+> **Historical private Web checkpoint — 26 Nov 2026:** [`0.20.0-beta.9`](https://chatgpt.com/plugins/plugins_6aee22530eb88191bed0e982d96d1218) was installed in the personal ChatGPT account (superseded by 0.21.0). Source readback confirmed **21 files, six Skills, nine existing curation rules and the semantic-quality cycle CS-SQ-01**. The prior `0.20.0-beta.8` remains a rollback baseline. Source/package CI passed; **automatic routing and comparative task-quality improvements in independent new chats are not established**. The historical beta.4 HOST-03R evidence is separate. [Beta.9 installation checkpoint](docs/CS_BETA9_PLUGIN_INSTALL_2026-11-26.md). Historical HOST-03R reference: [`0.20.0-beta.4`](docs/CS_NAVIGATOR_ESTADO_E_CONTINUIDADE_2026-11-06.md).
 
-> **Development candidate (4 Dec 2026):** Web Labs `0.20.0-beta.10` is integrated as an isolated experiment ([PR #147](https://github.com/eusourmr/chatgpt-skills/pull/147)); reproducible build and four CI workflows passed. CS-WEB-01 extends four of the six existing Skills, with 237 upstream guide paths indexed and 16 guides sampled, not fully reviewed. It is **not installed or host-qualified**. The stable line and installed beta.9 remain unchanged. [Current state](docs/CS_CURRENT_STATE.md).
+> **Historical beta.10 checkpoint (4 Dec 2026):** Web Labs `0.20.0-beta.10` is integrated as an isolated experiment ([PR #147](https://github.com/eusourmr/chatgpt-skills/pull/147)); reproducible build and four CI workflows passed. CS-WEB-01 extends four of the six existing Skills, with 237 upstream guide paths indexed and 16 guides sampled, not fully reviewed. It is **not installed or host-qualified**. The beta.10 source is preserved; 0.21.0 supersedes beta.9 in the private account. [Current state](docs/CS_CURRENT_STATE.md).
 
 **The curated skills catalog for the OpenAI ecosystem.** Unlike a flat community list, entries here are source-checked, categorized by use case, mapped to the open Agent Skills format, and separated by provenance: OpenAI-published, independently verified, or community-authored.
 
@@ -53,7 +53,7 @@ The quality catalog tracks **79 items** (`catalog.json`); the editorial catalog 
 
 **Current GitHub release: CS Navigator 0.17.0 — Learning & Academic Mastery.** The 0.16.0 Evergreen Core & Live Registry architecture is incorporated into 0.17.0; 0.16.0 is not a separate public release.
 
-The GitHub release is **not** an OpenAI Plugin Directory publication. A separate historical **0.17.0 private plugin record** was inspected. The **0.20.0-beta.9 Web Labs private plugin** is installed and its source checked, but its automatic application to a new chat has not been confirmed. The 0.18 RC3 candidate passed MCP protocol/tool-call checks **in CI**, not native ChatGPT qualification. Directory approval and publication remain unverified without a fresh portal record.
+The GitHub release is **not** an OpenAI Plugin Directory publication. A separate historical **0.17.0 private plugin record** was inspected. The **0.21.0 Web private plugin** is installed and its source checked, but its automatic application to a new chat has not been confirmed. The 0.18 RC3 candidate passed MCP protocol/tool-call checks **in CI**, not native ChatGPT qualification. Directory approval and publication remain unverified without a fresh portal record.
 
 0.17.0 adds `learning-mastery-coach` and `academic-writing-navigator` as registry-discoverable capabilities; both remain **designed**, not **tested**. The Evergreen Core contains six distributed skills; GitHub registry entries are bounded metadata, not remotely executable instructions. Healthcare workflows excluded by review remain outside public distribution.
 
@@ -74,7 +74,7 @@ The intended end-user experience is deliberately simple:
 
 Version lines:
 - GitHub CS Navigator release: **0.17.0**
-- Personal ChatGPT Web Labs plugin: **0.20.0-beta.9 installed, source checked, six Skills**, host auto-routing and outcomes unverified (26 Nov 2026); beta.8 remains rollback
+- Personal ChatGPT Web Labs plugin: **0.21.0 installed, source checked, six Skills** (4 Dec 2026); fresh-chat routing unverified; beta.9 is rollback
 - Separate historical 0.17.0 private account record: host activation unverified
 - OpenAI public directory submission: **approval/publication not currently verified**
 - 0.18 RC3: **CI MCP verified, native host activation pending**

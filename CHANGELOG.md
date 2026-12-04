@@ -2,20 +2,20 @@
 
 All notable changes to ChatGPT Skills are documented here.
 
-**Current stable GitHub CS Navigator line: 0.17.0. Personal ChatGPT Web Labs plugin: 0.20.0-beta.9 (source verified 26 Nov 2026).** Public Plugin Directory availability is still pending. The `chatgpt-skills` npm CLI remains independently versioned at `0.4.0`.
+**Current stable GitHub CS Navigator line: 0.17.0. Personal ChatGPT Web plugin: 0.21.0 (source verified 4 Dec 2026).** Public Plugin Directory availability is still pending. The `chatgpt-skills` npm CLI remains independently versioned at `0.4.0`.
 
 ## Web 0.21.0 — Natural Intelligence — 2026-12-04
 
 - Private Web stable-version source integrates six Skills, CS-SQ-01, CS-WEB-01 and CS-HUM-01, based on Humanizer 4.0.0 (MIT).
 - Single-source deterministic builder, same plugin identity and app binding; conversational activation, status and deactivation; no global always-on claim.
-- Beta.9 and beta.10 preserved as history and rollback/regression; 0.17.0 remains separate GitHub production line. Account installation and host qualification require independent evidence. [Release and usage](docs/CS_WEB_0210.md).
+- Beta.9 and beta.10 preserved as history and rollback/regression; 0.17.0 remains separate GitHub production line. Installed privately 4 Dec: 24 files, six Skills read back; current session still returned beta.9. Host behavior remains unverified. [Release and usage](docs/CS_WEB_0210.md).
 
 ## Web Labs 0.20.0-beta.10 — isolated candidate — 2026-12-04
 
 - CS-WEB-01: four specialist overlays, 237 pinned guide/reference paths, sample of 16 guides, six Skills preserved.
 - [PR #147](https://github.com/eusourmr/chatgpt-skills/pull/147) merged as an experiment; [CI](https://github.com/eusourmr/chatgpt-skills/actions/runs/47343690966) passed reproducible build, checksum and package boundaries. No candidate installation or host qualification.
 - Current Registry status rechecked: 61 distributable metadata entries; snapshot verified, original publication commit unknown.
-- [Current state](docs/CS_CURRENT_STATE.md); beta.9 remains installed and stable 0.17.0 is unchanged.
+- [Current state](docs/CS_CURRENT_STATE.md); at the beta.10 checkpoint beta.9 was installed; since superseded by 0.21.0. Stable GitHub 0.17.0 unchanged.
 
 ## Web Labs 0.20.0-beta.9 — qualidade semântica integrada às seis Skills — 2026-11-26
 
