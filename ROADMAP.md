@@ -26,9 +26,10 @@ Product positioning: **"CS Navigator é o canivete suíço para quem quer usar o
 | Production `0.17.0` | Preserved GitHub production line | Public Directory approval or activation in every conversation |
 | Private Web Labs `0.20.0-beta.4` | HOST-03R passed: six skills exposed, curator read, Registry called in the same session | Universal activation, effective routing or advantage over native ChatGPT |
 | Private Web Labs `0.20.0-beta.8` | **Installed in personal account, source reread:** six Skills and nine rules; package CI passed | Automatic activation/skill selection in a fresh chat, independent outcomes and A/B advantage |
-| Private Web Labs `0.20.0-beta.9` | **Installed 26 Nov 2026, read back:** 21 files, six Skills and CS-SQ-01; nine existing curator rules preserved | New-chat auto-routing, independent behavior and A/B quality improvement remain unqualified |
+| Private Web Labs rollback `0.20.0-beta.9` | **Installed 26 Nov 2026, read back:** 21 files, six Skills and CS-SQ-01; nine existing curator rules preserved | New-chat auto-routing, independent behavior and A/B quality improvement remain unqualified |
 | Original Labs `0.20.0-beta.3` | Historical comparison/rollback reference | A reason to reopen the completed Web connection investigation |
-| Private Web Labs `0.20.0-beta.10` | Isolated candidate merged via PR #147; four CI workflows passed, reproducible package | Installation, independent host behavior and A/B advantage; 12 WEB cases planned |
+| Private Web Labs historical `0.20.0-beta.10` | Isolated candidate merged via PR #147; four CI workflows passed, reproducible package | Installation, independent host behavior and A/B advantage; 12 WEB cases planned |
+| Private Web `0.21.0` | Installed/read back 4 Dec 2026, 24 files, six Skills, 11/11 CI workflows | Fresh-chat version and behavior; A/B not qualified |
 | Registry | 63 source entries, 61 distributable; live read-only status rechecked 04 Dec; pinned commit/blob snapshot | Installation or execution of those 61 capabilities; original publication commit unknown (`raw_source_commit=development`) |
 | Quality catalog | 79 items including 48 drafts; separate editorial catalog has 80 entries | Individual qualification of the 48 drafts |
 | Phase 3 start | Evidence checker, neutral packets, three source reviews; synthetic regression reproduced | New independent ROUTE-01/02 host passes, a clean A/B outcome, draft promotions |

@@ -7,11 +7,11 @@ ChatGPT Skills (CS) is an independent, human-governed catalog and trust layer fo
 
 ## Current release state (2026-12-04)
 
-- **CS Navigator 0.17.0 — Learning & Academic Mastery:** latest GitHub release; historical private 0.17.0 record is distinct from the installed Web Labs beta.9.
+- **CS Navigator 0.17.0 — Learning & Academic Mastery:** latest GitHub release; historical private 0.17.0 record is distinct from the installed Web 0.21.0.
 - **Evergreen Core:** six distributed skills, live GitHub-backed capability registry via public read-only MCP. MCP Inspector confirmed four tools and two healthcare exclusions through `get_capability`.
 - **Evidence boundary:** MCP Inspector success is not native ChatGPT semantic qualification or OpenAI public approval. The new learning and academic-writing capabilities remain `designed` until separately qualified.
-- **Private Web Labs:** 0.20.0-beta.9 installed and read back 26 Nov 2026; six Skills, CS-SQ-01, nine curation rules.
-- **Development:** 0.20.0-beta.10 isolated experiment merged, four CI workflows passed; not installed or host-qualified. CS-WEB-01 adds contextual web guidance to four existing Skills.
+- **Private Web:** 0.21.0 installed and read back 4 Dec; six Skills, three transversal methods. Historical 0.20.0-beta.9 read back 26 Nov, rollback.
+- **Historical development:** 0.20.0-beta.10 isolated experiment merged, four CI workflows passed; not installed or host-qualified. CS-WEB-01 adds contextual web guidance to four existing Skills.
 - **Registry:** 61 distributable metadata entries, live status rechecked 4 Dec; snapshot pinned by commit and blob, original publication commit unknown.
 - **Public Plugin Directory:** publication/approval unverified; final host qualification and review remain outstanding. [Current state](docs/CS_CURRENT_STATE.md).
 - **CLI/npm:** `chatgpt-skills@0.4.0` is an independent release line.
@@ -70,7 +70,7 @@ These paths have different update semantics. See [Getting Started](docs/GETTING_
 
 ## Current product direction
 
-Focus on independent host qualification F3.1/CUR08 and PC-04, beta.10 WEB01–12, and a tested installation/update/rollback path. Keep 0.17.0 stable, beta.9 installed, and candidate separate; no public submission claim before verified review. The 0.16 Evergreen architecture is incorporated into 0.17.0, not a separate public release. Historical 0.8 planning remains in repository history.
+Focus on independent host qualification F3.1/CUR08 and PC-04, 0.21.0 WEB01–12 and HUM01–12, and a tested installation/update/rollback path. Keep GitHub production 0.17.0 separate, 0.21.0 installed, and beta.9 rollback; no public submission claim before verified review. The 0.16 Evergreen architecture is incorporated into 0.17.0, not a separate public release. Historical 0.8 planning remains in repository history.
 
 ## Project principle
 
