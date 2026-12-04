@@ -1,5 +1,8 @@
 # CS Navigator — Como usar no ChatGPT, Codex e no repositório
 
+> **Community 0.21.0 — download público no GitHub:** edição portátil de seis Skills, sem app privado ou MCP obrigatório. Baixe o plugin completo ou os ZIPs individuais na [release](https://github.com/eusourmr/chatgpt-skills/releases/tag/cs-navigator-v0.21.0). Use apenas as opções de instalação disponíveis na conta. Distribuição GitHub não é aprovação no diretório OpenAI nem homologação de host. O núcleo 0.17.0 permanece como pacote legado separado; Web privada 0.21.0 preservada. [Installation / instalação](INSTALL_COMMUNITY_0210.md).
+
+
 > **Web 0.21.0 — Natural Intelligence:** linha privada com versão estável, consolidando CS-SQ-01, CS-WEB-01 e CS-HUM-01 nas seis Skills existentes. 0.21.0 instalada e relida em 04/12/2026 (24 arquivos, seis Skills); beta.9 é rollback e beta.10 é checkpoint histórico. Esta sessão ainda retornou beta.9 na leitura direta da Skill; falta testar um novo chat. Homologação no host, ganho comparativo e aprovação pública ainda não comprovados. Veja [como usar](CS_WEB_0210.md).
 
 

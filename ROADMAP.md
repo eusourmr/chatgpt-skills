@@ -1,5 +1,8 @@
 # CS Navigator — active roadmap
 
+> **Community 0.21.0 — public GitHub download:** the portable six-Skill edition has no private app binding or mandatory MCP. Download the complete plugin or individual curator/specialist Skill ZIPs from [Releases](https://github.com/eusourmr/chatgpt-skills/releases/tag/cs-navigator-v0.21.0); use only supported installation surfaces. GitHub distribution does not establish OpenAI directory approval or host qualification. The original 0.17.0 Evergreen Core is a separate legacy package; the private Web 0.21.0 remains unchanged. [Installation / instalação](docs/INSTALL_COMMUNITY_0210.md).
+
+
 > **Web 0.21.0 — Natural Intelligence:** private stable-version track consolidates CS-SQ-01, CS-WEB-01 and CS-HUM-01 across the six existing Skills. 0.21.0 was installed and read back on 4 Dec 2026 (24 files, six Skills); beta.9 is the rollback baseline and beta.10 is a historical development checkpoint. This already-open session still returned beta.9 via the Skill reader; fresh-chat activation remains unverified. Host qualification, comparative benefit and public approval remain unverified. See [usage and release boundaries](docs/CS_WEB_0210.md).
 
 
@@ -172,3 +175,7 @@ Close beta development as history; private stable-version source is separate fro
 ### Instalação 0.21.0 — 04/12/2026
 
 PR #149 mesclada, 11/11 workflows aprovados, ZIP verificado, plugin pessoal atualizado e 24 arquivos relidos. A sessão atual ainda retorna beta.9 via Skill reader; novo chat e testes independentes permanecem pendentes. Veja [estado atual](docs/CS_CURRENT_STATE.md).
+
+## 04/12/2026 — distribuição Community 0.21.0
+
+Nova edição portátil pública, seis Skills, ZIP completo e seis individuais, hashes e build reproduzível. Marketplace mantém a identidade antiga do núcleo 0.17.0 e acrescenta Community separada. Publicação GitHub por workflow após merge; testes de instalação de terceiros e homologação de host continuam abertos. [Instalação](docs/INSTALL_COMMUNITY_0210.md).

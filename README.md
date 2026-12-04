@@ -1,5 +1,8 @@
 # ChatGPT Skills
 
+> **Community 0.21.0 — public GitHub download:** the portable six-Skill edition has no private app binding or mandatory MCP. Download the complete plugin or individual curator/specialist Skill ZIPs from [Releases](https://github.com/eusourmr/chatgpt-skills/releases/tag/cs-navigator-v0.21.0); use only supported installation surfaces. GitHub distribution does not establish OpenAI directory approval or host qualification. The original 0.17.0 Evergreen Core is a separate legacy package; the private Web 0.21.0 remains unchanged. [Installation / instalação](docs/INSTALL_COMMUNITY_0210.md).
+
+
 > **Web 0.21.0 — Natural Intelligence:** private stable-version track consolidates CS-SQ-01, CS-WEB-01 and CS-HUM-01 across the six existing Skills. 0.21.0 was installed and read back on 4 Dec 2026 (24 files, six Skills); beta.9 is the rollback baseline and beta.10 is a historical development checkpoint. This already-open session still returned beta.9 via the Skill reader; fresh-chat activation remains unverified. Host qualification, comparative benefit and public approval remain unverified. See [usage and release boundaries](docs/CS_WEB_0210.md).
 
 
@@ -51,7 +54,7 @@ The quality catalog tracks **79 items** (`catalog.json`); the editorial catalog 
 
 ## 🛡️ Current CS Navigator release
 
-**Current GitHub release: CS Navigator 0.17.0 — Learning & Academic Mastery.** The 0.16.0 Evergreen Core & Live Registry architecture is incorporated into 0.17.0; 0.16.0 is not a separate public release.
+**Legacy Evergreen Core GitHub release: CS Navigator 0.17.0 — Learning & Academic Mastery.** The 0.16.0 Evergreen Core & Live Registry architecture is incorporated into 0.17.0; 0.16.0 is not a separate public release.
 
 The GitHub release is **not** an OpenAI Plugin Directory publication. A separate historical **0.17.0 private plugin record** was inspected. The **0.21.0 Web private plugin** is installed and its source checked, but its automatic application to a new chat has not been confirmed. The 0.18 RC3 candidate passed MCP protocol/tool-call checks **in CI**, not native ChatGPT qualification. Directory approval and publication remain unverified without a fresh portal record.
 

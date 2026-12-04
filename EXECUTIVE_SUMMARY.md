@@ -1,5 +1,8 @@
 # Executive Summary — ChatGPT Skills
 
+> **Community 0.21.0 — public GitHub download:** the portable six-Skill edition has no private app binding or mandatory MCP. Download the complete plugin or individual curator/specialist Skill ZIPs from [Releases](https://github.com/eusourmr/chatgpt-skills/releases/tag/cs-navigator-v0.21.0); use only supported installation surfaces. GitHub distribution does not establish OpenAI directory approval or host qualification. The original 0.17.0 Evergreen Core is a separate legacy package; the private Web 0.21.0 remains unchanged. [Installation / instalação](docs/INSTALL_COMMUNITY_0210.md).
+
+
 > **Web 0.21.0 — Natural Intelligence:** private stable-version track consolidates CS-SQ-01, CS-WEB-01 and CS-HUM-01 across the six existing Skills. 0.21.0 was installed and read back on 4 Dec 2026 (24 files, six Skills); beta.9 is the rollback baseline and beta.10 is a historical development checkpoint. This already-open session still returned beta.9 via the Skill reader; fresh-chat activation remains unverified. Host qualification, comparative benefit and public approval remain unverified. See [usage and release boundaries](docs/CS_WEB_0210.md).
 
 
@@ -7,7 +10,7 @@ ChatGPT Skills (CS) is an independent, human-governed catalog and trust layer fo
 
 ## Current release state (2026-12-04)
 
-- **CS Navigator 0.17.0 — Learning & Academic Mastery:** latest GitHub release; historical private 0.17.0 record is distinct from the installed Web 0.21.0.
+- **CS Navigator 0.17.0 — Learning & Academic Mastery:** legacy Evergreen Core GitHub release; historical private 0.17.0 record is distinct from the installed Web 0.21.0.
 - **Evergreen Core:** six distributed skills, live GitHub-backed capability registry via public read-only MCP. MCP Inspector confirmed four tools and two healthcare exclusions through `get_capability`.
 - **Evidence boundary:** MCP Inspector success is not native ChatGPT semantic qualification or OpenAI public approval. The new learning and academic-writing capabilities remain `designed` until separately qualified.
 - **Private Web:** 0.21.0 installed and read back 4 Dec; six Skills, three transversal methods. Historical 0.20.0-beta.9 read back 26 Nov, rollback.

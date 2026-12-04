@@ -1,8 +1,16 @@
 # Changelog
 
+> **Community 0.21.0 — public GitHub download:** the portable six-Skill edition has no private app binding or mandatory MCP. Download the complete plugin or individual curator/specialist Skill ZIPs from [Releases](https://github.com/eusourmr/chatgpt-skills/releases/tag/cs-navigator-v0.21.0); use only supported installation surfaces. GitHub distribution does not establish OpenAI directory approval or host qualification. The original 0.17.0 Evergreen Core is a separate legacy package; the private Web 0.21.0 remains unchanged. [Installation / instalação](docs/INSTALL_COMMUNITY_0210.md).
+
+
 All notable changes to ChatGPT Skills are documented here.
 
 **Current stable GitHub CS Navigator line: 0.17.0. Personal ChatGPT Web plugin: 0.21.0 (source verified 4 Dec 2026).** Public Plugin Directory availability is still pending. The `chatgpt-skills` npm CLI remains independently versioned at `0.4.0`.
+
+## Community 0.21.0 — public GitHub distribution — 2026-12-04
+
+- Portable edition with six Skills, no account-bound app or mandatory MCP; complete plugin plus six individual Skill archives and SHA-256 manifest.
+- Public marketplace entry distinct from legacy 0.17.0; GitHub release workflow publishes immutable assets. Third-party host validation and public OpenAI directory approval remain separate.
 
 ## Web 0.21.0 — Natural Intelligence — 2026-12-04
 
