@@ -18,6 +18,10 @@ class MaturitySnapshot(unittest.TestCase):
         baseline = data("plugins/cs-navigator-web-labs-current/QUALIFICATION-MANIFEST.json")
         self.assertEqual(baseline["version"], "0.20.0-beta.9")
         self.assertEqual(baseline["skill_count"], 6)
+        stable = data("plugins/cs-navigator-web-stable/QUALIFICATION-MANIFEST.json")
+        self.assertEqual(stable["version"], "0.21.0")
+        self.assertEqual(stable["humanizer_skills_reviewed"], 6)
+        self.assertIs(stable["candidate_host_accepted"], False)
         self.assertIs(baseline["candidate_host_accepted"], False)
         self.assertEqual(baseline["umnoo_integration"], "disabled_not_integrated")
 
@@ -32,7 +36,7 @@ class MaturitySnapshot(unittest.TestCase):
         ):
             with self.subTest(path=p):
                 s = read(p)
-                for version in ("0.17.0", "0.20.0-beta.9", "0.20.0-beta.10"):
+                for version in ("0.17.0", "0.20.0-beta.9", "0.20.0-beta.10", "0.21.0"):
                     self.assertIn(version, s)
                 self.assertIn("CS_CURRENT_STATE.md", s) if p != "docs/CS_CURRENT_STATE.md" else None
         self.assertNotIn("Current candidate: **CS Navigator 0.9.2", read("docs/PLUGIN_MAINTENANCE.md"))
