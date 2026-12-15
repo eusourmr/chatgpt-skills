@@ -1,0 +1,18 @@
+{
+  "version": "0.22.0",
+  "plugin_name": "cs-navigator-community",
+  "skill_count": 6,
+  "private_app_binding": false,
+  "mcp_bundled": false,
+  "requires_local_executor": false,
+  "candidate_host_accepted": false,
+  "public_directory_approved": false,
+  "submission_state": "package_preparation_portal_not_verified",
+  "umnoo_integration": "disabled_not_integrated",
+  "methods": [
+    "CS-SQ-01",
+    "CS-WEB-01",
+    "CS-HUM-01",
+    "CS-ON-01"
+  ]
+}

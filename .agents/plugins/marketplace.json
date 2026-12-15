@@ -5,10 +5,10 @@
   },
   "plugins": [
     {
-      "name": "cs-navigator",
+      "name": "cs-navigator-community",
       "source": {
         "source": "local",
-        "path": "./plugins/cs-navigator"
+        "path": "./plugins/cs-navigator-community-022"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -17,10 +17,10 @@
       "category": "Productivity"
     },
     {
-      "name": "cs-navigator-community",
+      "name": "cs-navigator",
       "source": {
         "source": "local",
-        "path": "./plugins/cs-navigator-community"
+        "path": "./plugins/cs-navigator"
       },
       "policy": {
         "installation": "AVAILABLE",

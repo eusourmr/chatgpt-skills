@@ -1,0 +1,977 @@
+{
+  "schema": "cs.modern-web-source-index.v1",
+  "upstream": "googlechrome/modern-web-guidance",
+  "revision": "9eb7c2884b645e85d6da1731fcaa96f5146f01a6",
+  "license": "Apache-2.0",
+  "review_date": "2026-12-04",
+  "guide_count": 237,
+  "review_scope": "Directory inventory; two entrypoint SKILL.md files reviewed; excerpts of 16 guides inspected; not full corpus review or host behavior qualification",
+  "sampled_guides": [
+    "skills/modern-web-guidance/guides/accessibility/accessibility.md",
+    "skills/modern-web-guidance/guides/css/css-layout.md",
+    "skills/modern-web-guidance/guides/forms/ime-safe-enter-submit.md",
+    "skills/modern-web-guidance/guides/performance/identify-inp-causes.md",
+    "skills/modern-web-guidance/guides/security/sanitize-untrusted-html.md",
+    "skills/modern-web-guidance/guides/security/validate-origins.md",
+    "skills/modern-web-guidance/guides/pwa/migrate-web-app-origin.md",
+    "skills/modern-web-guidance/guides/built-in-ai/prompt-api.md",
+    "skills/modern-web-guidance/guides/webmcp/webmcp.md",
+    "skills/modern-web-guidance/guides/privacy/privacy.md",
+    "skills/modern-web-guidance/guides/ui-components/dialog.md",
+    "skills/modern-web-guidance/guides/ui-atoms/responsive-table.md",
+    "skills/modern-web-guidance/guides/user-experience/content-first-noise-reduction.md",
+    "skills/modern-web-guidance/guides/visual-design/improve-text-layout-and-legibility.md",
+    "skills/modern-web-guidance/guides/html/accessible-web-components.md",
+    "skills/modern-web-guidance/guides/wasm/cpp-on-the-web.md"
+  ],
+  "guides": [
+    {
+      "path": "skills/chrome-extensions/references/extensions/api-calling.md",
+      "blob_sha": "d1cfba5b9ba6a8f0cf7c8a55b8774b9fc5bcb58e"
+    },
+    {
+      "path": "skills/chrome-extensions/references/extensions/auth-identity.md",
+      "blob_sha": "bc819714f0583357e090c4377ea012e870a4fbec"
+    },
+    {
+      "path": "skills/chrome-extensions/references/extensions/content-scripts.md",
+      "blob_sha": "d87c58d4d617562f78d94d8172806c0433b0f82b"
+    },
+    {
+      "path": "skills/chrome-extensions/references/extensions/context-menus.md",
+      "blob_sha": "d04b3e7d03d4e7495e3175af657fc4122f24354a"
+    },
+    {
+      "path": "skills/chrome-extensions/references/extensions/csp-sandbox.md",
+      "blob_sha": "3a19438c1fce6b2a1a5bf2cd10863719dca2c3b7"
+    },
+    {
+      "path": "skills/chrome-extensions/references/extensions/declarative-net-request.md",
+      "blob_sha": "6a24a67ba981c04605fc70d1131e135fb88d174c"
+    },
+    {
+      "path": "skills/chrome-extensions/references/extensions/devtools.md",
+      "blob_sha": "6c99e83ce0a75a15219c48091e7cd8bfd0aa0b02"
+    },
+    {
+      "path": "skills/chrome-extensions/references/extensions/icons.md",
+      "blob_sha": "a2340867a90faec63b59ccf5fd84be80ce64468d"
+    },
+    {
+      "path": "skills/chrome-extensions/references/extensions/media-capture.md",
+      "blob_sha": "21333ebf62d5f315c09ce5ca7a7013c768b87529"
+    },
+    {
+      "path": "skills/chrome-extensions/references/extensions/message-passing.md",
+      "blob_sha": "7846ac49b3fad54c95e823fddb345386b7e4cd83"
+    },
+    {
+      "path": "skills/chrome-extensions/references/extensions/omnibox.md",
+      "blob_sha": "0d9816e3465958698bca8bca6fc88398cdee51fc"
+    },
+    {
+      "path": "skills/chrome-extensions/references/extensions/permissions.md",
+      "blob_sha": "c104bef73a1c3280abcd1cedafa08487aeebaaae"
+    },
+    {
+      "path": "skills/chrome-extensions/references/extensions/popup-ui.md",
+      "blob_sha": "8e152843d6344baad506d72f772a9521d7116914"
+    },
+    {
+      "path": "skills/chrome-extensions/references/extensions/prompt-api.md",
+      "blob_sha": "bda04cd028f87171ab07801c37b2d08a501675d5"
+    },
+    {
+      "path": "skills/chrome-extensions/references/extensions/service-worker.md",
+      "blob_sha": "20b88c6925573ebaebf0f96c6c0debf004b27283"
+    },
+    {
+      "path": "skills/chrome-extensions/references/extensions/side-panel.md",
+      "blob_sha": "5a1e5b7613ed9c0cd8efc7a2ae3a449d39ca82be"
+    },
+    {
+      "path": "skills/chrome-extensions/references/extensions/storage.md",
+      "blob_sha": "0909440b3a3a6aa61e037a6c44a5202aa07e66d1"
+    },
+    {
+      "path": "skills/chrome-extensions/references/extensions/tab-management.md",
+      "blob_sha": "c86855a324892a1d1b1e26ffea15aae3dad117f9"
+    },
+    {
+      "path": "skills/chrome-extensions/references/extensions/user-scripts.md",
+      "blob_sha": "ec9dff89bf193320b4ad13443ec1fc038639856f"
+    },
+    {
+      "path": "skills/chrome-extensions/references/webstore/chromewebstore-template.md",
+      "blob_sha": "976e9a5790cd738e5698f034c17592ab6ac49a50"
+    },
+    {
+      "path": "skills/chrome-extensions/references/webstore/privacy-policy.md",
+      "blob_sha": "7715376047e3d9c0312366f8ee1ccd4ba0d920bd"
+    },
+    {
+      "path": "skills/chrome-extensions/references/webstore/review-checklist.md",
+      "blob_sha": "0ad374a37418b9052745f7da9e886012f9a3db6b"
+    },
+    {
+      "path": "skills/chrome-extensions/references/webstore/store-listing.md",
+      "blob_sha": "46c75037faade86fe3da51ead8e79407fb05e64d"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/accessibility/accessibility.md",
+      "blob_sha": "00cb44a2b73a9f808a97e60abfff858cd82543d8"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/accessibility/accessible-error-announcement.md",
+      "blob_sha": "725b6cfb216108d95bb742b417d57b5d2662ca47"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/accessibility/accessible-generated-content.md",
+      "blob_sha": "299c9a93fa6737c33c68012bfd84be3b36287180"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/accessibility/respect-os-text-scale.md",
+      "blob_sha": "4ed75063c0c3a56214640256db3bb6498d70908a"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/built-in-ai/language-detection.md",
+      "blob_sha": "227dc6623662842e38989ee44868a507b81b6933"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/built-in-ai/language-model.md",
+      "blob_sha": "aa19d1b8e4b8f60a74a33699e225bb75d32a3b3b"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/built-in-ai/prompt-api.md",
+      "blob_sha": "aa19d1b8e4b8f60a74a33699e225bb75d32a3b3b"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/built-in-ai/summarizer.md",
+      "blob_sha": "739018c712f0fe61f96423540d6b2d3b116990fb"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/built-in-ai/translator.md",
+      "blob_sha": "339849cce0f6f41e6971b67df3c2d2ec00dac32b"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/css/animate-to-intrinsic-sizes.md",
+      "blob_sha": "a5ce2e12dbcd7a811e1f3bcd9c2eba7eec6d9a77"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/css/atrule-support-conditionals.md",
+      "blob_sha": "81250ff6e629d8b9b1744bc6ee029015beab9e7b"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/css/calculate-with-intrinsic-sizes.md",
+      "blob_sha": "1eb062c0beabeb6d85b14199a70d01963e99e535"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/css/child-state-based-styling.md",
+      "blob_sha": "71b161679469d1889ae2edd7158043edf7cdd9db"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/css/content-based-styling.md",
+      "blob_sha": "2841d56ce04bccff4a55c117a946816322e52086"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/css/css-layout.md",
+      "blob_sha": "b85ad03bcf16321e932c2f1988129aa24efd4fc8"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/css/css.md",
+      "blob_sha": "b848c9f6c2c64bd18b740bed6bc04ed05f8da317"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/css/design-token-reactivity.md",
+      "blob_sha": "2d434606b45ff6e098b917ca777bcf2967fa3f6a"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/css/dynamic-sibling-styling.md",
+      "blob_sha": "637f2d5bc2260095edf6cb782572bc18940603f2"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/css/fluid-scaling.md",
+      "blob_sha": "df1a371cd57fb6ff0357db3ba2beb80cbf864624"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/css/individual-transform-properties.md",
+      "blob_sha": "728d0c98025cae51073f15cdd2c0be5384393361"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/css/overflow-clipping-control.md",
+      "blob_sha": "6c1191497980072340995cffbd61ee0231444c5b"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/css/reduce-style-repetition.md",
+      "blob_sha": "4c8246dc4ef47d38ce2769cbaf5210cd9ef85029"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/css/responsive-design.md",
+      "blob_sha": "201139cc40609b700871e99b5611dd7a3f7ca56d"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/css/selector-atrule-combinations.md",
+      "blob_sha": "c6002f5212c7cf5a14191d276558b6d806093186"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/css/size-aware-styling.md",
+      "blob_sha": "5085d5554327e241bdb9029d68c8dc0b4049ed33"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/css/style-parent-with-has.md",
+      "blob_sha": "52eb109ebd562ec205ef6b5013ed23df144bae25"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/css/usage-aware-component-variations.md",
+      "blob_sha": "3d66a3feba3f706accb3a9b1c86d5b4f8549b18f"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/forms/animated-select-picker.md",
+      "blob_sha": "05b587a3d3e26c84f10381ce6c7d5a4ca355650f"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/forms/autofill-address-form.md",
+      "blob_sha": "9513c71a42097087dae9e89154fe272049f76a2e"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/forms/autofill-highlight-inputs.md",
+      "blob_sha": "1f1affb3c7c31cbf395ac8422ac3058defbb974e"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/forms/autofill-payment-form.md",
+      "blob_sha": "7bbb76695a8ca3592652576aa81c919996b02172"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/forms/autofill-sign-in-form.md",
+      "blob_sha": "9d0a2bcccedd0609b9f89dca7ade111c9445d8c0"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/forms/autofill-sign-up-form.md",
+      "blob_sha": "45eb8635e601ca206b54777a20fc993c36bd972f"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/forms/brand-consistent-forms.md",
+      "blob_sha": "3c64efe9ab8ee40181771318ab2e3af45dd5cbff"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/forms/branded-select-styling.md",
+      "blob_sha": "658d240816d467878c92b214c2e3166eff567689"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/forms/custom-select-picker-layouts.md",
+      "blob_sha": "324bec62ecdef3a9596b8a8081ee09a42091f2d4"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/forms/form-fields-automatically-fit-contents.md",
+      "blob_sha": "ba3e6b5815be59d704e7e551b6aac933dfca64a3"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/forms/forms.md",
+      "blob_sha": "70ade723f074bee4dd855e17ba9212dfed6f584a"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/forms/ime-safe-enter-submit.md",
+      "blob_sha": "add93ece692d645890f024e26c2eb7485149700b"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/forms/required-field-feedback.md",
+      "blob_sha": "f136a4ba4f87501ea108b65d08f6a6cc99f11473"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/forms/rich-media-picker.md",
+      "blob_sha": "fd71324aae2815c2ff920f776e233eda41d5846e"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/forms/select-menu-interaction.md",
+      "blob_sha": "248e3117568f55badb7224fd8313564faa374b71"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/forms/slider.md",
+      "blob_sha": "eb43e894013b0b05bc4f27df3a23a5859cf0bdff"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/forms/sms-otp-form.md",
+      "blob_sha": "284286fa4c68ffe794f92caf07c39bc770fcb1c1"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/forms/switch.md",
+      "blob_sha": "9d4c608b25d12aa84c1cc9f3fd0ecb76c8578241"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/forms/validate-input-after-interaction.md",
+      "blob_sha": "29ed1c6f13efa2ae7a600e6787b4b15074c5caad"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/html/accessible-web-components.md",
+      "blob_sha": "2eae4944d7e433ebbab1eca151af3909577d54d4"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/html/custom-elements.md",
+      "blob_sha": "516e3d4da732e7279bff8971efbf98c0750def2a"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/html/form-associated-custom-elements.md",
+      "blob_sha": "4f3d2613e522d2c2deffb48d23dea1e447057ad6"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/html/html.md",
+      "blob_sha": "75b22a024d21fc7cd3ef9a7ab088d32a6612246c"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/html/prerendering-custom-elements.md",
+      "blob_sha": "dc5355d2cc815f2d9151269d3afeccc3c9931711"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/html/shadow-dom.md",
+      "blob_sha": "5fd05d4ec185490bfccadf4aa15c86a624071c5c"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/html/styling-web-components.md",
+      "blob_sha": "93fb7dc67aac5c4b9abc69e005d7abb012d5dbcd"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/html/web-components.md",
+      "blob_sha": "0f3b15cfc4ef80f957fc684655d9055b7c0fa1e8"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/js/calculate-event-differentials.md",
+      "blob_sha": "f40a7c391e58f352acfa65fca362ff8d9b6c3527"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/js/capture-location-agnostic-data.md",
+      "blob_sha": "98cb37c9f24461c73163ee86ba51c9f726d33594"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/js/coordinate-global-events.md",
+      "blob_sha": "83a5271f853667e44d09efdda5a520da8f1ad855"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/js/js.md",
+      "blob_sha": "3945f6ca44653d925bafe7bf6cce092bb9a0e585"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/js/sort-high-precision-timestamps.md",
+      "blob_sha": "95d88de1dd1dd154883fa813d0b4b57fe93b829b"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/js/support-global-calendar-systems.md",
+      "blob_sha": "cc60f869514485af8e9dc5b67229e737b544128c"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/performance/batch-analytics-events.md",
+      "blob_sha": "a5ca12cac9bc17d452ebf5c76f9d9c509d17569f"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/performance/break-up-long-tasks.md",
+      "blob_sha": "d6346a92594ee2d645ac13799ed8c5cdc45a8d23"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/performance/calculate-total-foreground-time.md",
+      "blob_sha": "d24cb256dec3919a10fbe1b4ea55f7c398971eed"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/performance/conditional-async-dependencies.md",
+      "blob_sha": "a7c5445aeb0d705ec217c5b0c1267f33dd64e2e3"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/performance/custom-ml-model-inference.md",
+      "blob_sha": "356c192e1dc4c7e60dddc1b2004a64b4155a787f"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/performance/data-parallel-computation.md",
+      "blob_sha": "889852bb7f7257a156f962a4c9bb3d4b75de0cc5"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/performance/defer-rendering-heavy-content.md",
+      "blob_sha": "4a8c54894ddd13d62182f777048c91f43b9e3023"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/performance/defer-work-until-scroll-ends.md",
+      "blob_sha": "44caa622d4b50b1d3826b380fc068dca1ecfabd8"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/performance/deliver-optimized-decorative-images.md",
+      "blob_sha": "d31dad97952f2146296fe697c88777a75d3af759"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/performance/deprioritize-background-fetches.md",
+      "blob_sha": "f0dc0a7a58fcb1061d543735a4a5a41050bdbdb0"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/performance/detect-initial-visibility-state.md",
+      "blob_sha": "30f82a552a1a9b7584fd1b7923ab91776f8f09dd"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/performance/efficient-background-processing.md",
+      "blob_sha": "fe59af2fadf3d33b7584201559657e56287642bf"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/performance/faster-spa-view-transitions.md",
+      "blob_sha": "f2b0889047701d1b95bad5a3c7d792157fb41c18"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/performance/flicker-free-client-side-ab-testing.md",
+      "blob_sha": "37233117916a61829e87d047803856b231f265d5"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/performance/full-session-analytics.md",
+      "blob_sha": "584e3277af9abbce6dbeea71c7bc300f23f229aa"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/performance/identify-heavy-scripts.md",
+      "blob_sha": "ce45e1eece014aedda14c337038711606d5b971b"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/performance/identify-inp-causes.md",
+      "blob_sha": "e7f1170e3e6b7892c9f34d84cd897358213e106c"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/performance/improve-next-page-load-performance.md",
+      "blob_sha": "8d467f3dc561140982b342d2417c6d8593c2372e"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/performance/interaction-paint-timing.md",
+      "blob_sha": "b0bfc4a87421aa49e2fd3d2475be35abd333e8ef"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/performance/interactions-in-complex-layouts.md",
+      "blob_sha": "77173f4628937dfc6bd4d933f42500d8ef381440"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/performance/large-scene-rendering.md",
+      "blob_sha": "c00b35d91b06f15eb42472f7bb3ef4d746f2c30a"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/performance/lazy-load-video-and-audio.md",
+      "blob_sha": "de639ddc74cf21a4cdc64ac8e555cbb1c283e9cd"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/performance/optimize-image-priority.md",
+      "blob_sha": "c07bf3f6f949b4621431a264a5442a16c93e6149"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/performance/optimize-preload-priority.md",
+      "blob_sha": "cf317756974879972d98fd5a2c3f5415ecdd4b1c"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/performance/optimize-script-priority.md",
+      "blob_sha": "ed5cad7e205d5d9ee2cf6b1090a3fc8be7efa95e"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/performance/out-of-order-html-streaming.md",
+      "blob_sha": "b89e1a9b81116c869de58e495965d0a86a69cb14"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/performance/performance.md",
+      "blob_sha": "59151f969379bca9f4bc173ee35cb4d2d8c4f43b"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/performance/resolution-optimized-pseudo-elements.md",
+      "blob_sha": "da5f76d545f9b5b508195b3483b0d804abbf80aa"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/performance/schedule-tasks-by-priority.md",
+      "blob_sha": "06d76fbc78caf0302c223c248da3e1d186dadd0a"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/privacy/privacy.md",
+      "blob_sha": "c6fe3610e59417e2925ed0a2aedc668eaf4e0678"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/pwa/install-web-app.md",
+      "blob_sha": "e99d14f9713654dff9334e737a6ece9d61f86bca"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/pwa/migrate-web-app-origin.md",
+      "blob_sha": "078ba7c06a142ffa7f94dca63345a7ff69f3c600"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/security/client-side-encryption.md",
+      "blob_sha": "3d359ae33fc1ff22fec9faf7156f1f882eab7721"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/security/digital-signatures.md",
+      "blob_sha": "0aea909fc3b4b371556797c408cc86103636f6c1"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/security/local-network-access.md",
+      "blob_sha": "59c5d04164d1bee8d64e8c4b476e510ab23dacb5"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/security/passkey-authentication.md",
+      "blob_sha": "05d89e4b87a60324140733da65dc18eb9cac05e4"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/security/passkey-conditional-create.md",
+      "blob_sha": "2a05eff9a3d10f2b8529cc23f798accbfc1562b2"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/security/passkey-management.md",
+      "blob_sha": "65e33d47a4bf1bc020e4d98480077a4c264902c4"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/security/passkey-reauthentication.md",
+      "blob_sha": "64b1a77a7d7d75878647e8ae2232a3996caa6c8e"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/security/passkey-registration.md",
+      "blob_sha": "fbc0d0a081d4e25d7bd447decff6cce0b859ff28"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/security/passkeys.md",
+      "blob_sha": "f002798d5595613748324dfe6079a6075d304fc6"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/security/quick-sign-ins.md",
+      "blob_sha": "251aa8920bec3f39e797e2704f750046df02c399"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/security/restrict-outbound-connections.md",
+      "blob_sha": "1e83d1ae498fa6f29b443a0ebe5cf867d379eaf2"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/security/sanitize-untrusted-html.md",
+      "blob_sha": "a1a051bbedef63f2758d2d9773e1b2fafee35cfd"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/security/secure-external-subresources.md",
+      "blob_sha": "464250a9310f8367b2ca4fe4a76198d3cfbca6f7"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/security/security.md",
+      "blob_sha": "c1b0a640385739bffb77ffc3f5f92d3d79e2831f"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/security/trusted-types.md",
+      "blob_sha": "121c918bd525eecae9d91f7ebb0f6f50bb1f20d6"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/security/validate-origins.md",
+      "blob_sha": "c3bafd1c31f89f41654fa76d0aaad34bbe1e8171"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/security/verify-email-ownership.md",
+      "blob_sha": "50b1542b16ede39cbf7739bee59314dd9102b8f3"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-atoms/carousel-slide-effects.md",
+      "blob_sha": "3c570bf9ee7239a1518c5c24c96a9765c8650b6b"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-atoms/component-specific-light-dark-theme.md",
+      "blob_sha": "0b7c413173aae61e9f5ed1810c84c082aaa4eb7d"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-atoms/icons.md",
+      "blob_sha": "19c357184f0e126ece3a59a7b011936389f3a362"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-atoms/position-aware-tooltips.md",
+      "blob_sha": "310b1c236485617a8c1baa1064d6bdf15afe6171"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-atoms/pull-to-reveal.md",
+      "blob_sha": "42bb5314e1c11468994629b3d4b003263722daa4"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-atoms/responsive-table.md",
+      "blob_sha": "61fc1cf57470beb550b96226223c859d3ea3b237"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-atoms/scroll-position-aware-elements.md",
+      "blob_sha": "97ef66d92d8763c19ee73f469933a79d8bc0c8f7"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-atoms/scroll-progress-indicator.md",
+      "blob_sha": "c4e97fcf5a5cce98f352e947f9b778030bc56d2b"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-atoms/scrollability-affordance-hints.md",
+      "blob_sha": "0807b7c8c3a3a8ddb5191c46e7cbe5560b97aff1"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-atoms/shrinking-header-on-scroll.md",
+      "blob_sha": "28878eea0674f3a0ee5e01540ae8fda51fa6d355"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-atoms/single-line-overflow.md",
+      "blob_sha": "07f04ceaaafce6ec92b87cd52b78200bc5da768a"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-atoms/state-aware-sticky-headers.md",
+      "blob_sha": "1cadea81e67661b32b01751ebc605d22b87331b8"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-atoms/viewport-aware-dropdowns.md",
+      "blob_sha": "7eb8eb25794ac93bf6256a7d35642934544ef103"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-behaviors/2d-panning.md",
+      "blob_sha": "88a5fddf808bf77c41ec063551f4320828f31a3c"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-behaviors/anchor-positioning-tab-underline.md",
+      "blob_sha": "640a84376e65b699c0aed8c45585d08dfc9c69a9"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-behaviors/animate-element-entry-exit.md",
+      "blob_sha": "5095af15d71fd8e82e4fc1fcc7e2d980f6a793b0"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-behaviors/animate-to-from-top-layer.md",
+      "blob_sha": "bae644c412350ebd01d24de6ac98bd6857b8ddc5"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-behaviors/carousel-snap-highlights.md",
+      "blob_sha": "f90c76638ccc407fc0a0d717d556dfcdab9ca2a8"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-behaviors/consistent-cross-document-transitions.md",
+      "blob_sha": "3998f7e2c3b2e841cf06382e02556337dbfb9604"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-behaviors/cross-document-transitions.md",
+      "blob_sha": "fe30d7c87d746667a8473843599d72a74ee4ffa8"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-behaviors/custom-button-actions.md",
+      "blob_sha": "3d5ef488b2e3a8ec70ee511a3a8b401777de49e5"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-behaviors/declarative-dialog-popover-control.md",
+      "blob_sha": "3611fc21a4d8723b47739ec9f18b89e604ad5b9f"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-behaviors/directional-navigation-transitions.md",
+      "blob_sha": "1969eb07257614e4f5fea076379a633c9ef4194b"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-behaviors/drag-and-drop.md",
+      "blob_sha": "5538fae80f544f828e769f604d0b1a5c225fbe6f"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-behaviors/drag.md",
+      "blob_sha": "2e0cc76020f10add70532e98b9a67511039051d2"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-behaviors/dynamic-sibling-animations.md",
+      "blob_sha": "01d9c6cbb15e64ff19798c19a22943bcf1e067e3"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-behaviors/dynamic-sort.md",
+      "blob_sha": "e29f5afb748f4660f310970f8a6c31f6888886ac"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-behaviors/group-element-transitions.md",
+      "blob_sha": "be67fe38be82afc8053858210b5e2a66ab9f70e8"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-behaviors/highlight-text-ranges.md",
+      "blob_sha": "8a68dd656fa375b3a480211c0f57d519bfefcd22"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-behaviors/interactive-content-reveal.md",
+      "blob_sha": "249a3e0a6e5d6989ee5aefeec59399ef89204c30"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-behaviors/interest-triggered-action-previews.md",
+      "blob_sha": "f00a094ee8fc9f623b0bf92c3a3b52814e08a2f5"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-behaviors/interest-triggered-tooltips.md",
+      "blob_sha": "75772e615313b20f34d41df2dc5d9269ab38acfc"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-behaviors/light-dismiss-a-dialog.md",
+      "blob_sha": "6fef5fa957ad0512ff7949e0e235d730788b74d7"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-behaviors/motion.md",
+      "blob_sha": "b76a9351e2415ecd49efe04ab0b741f40caf34d0"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-behaviors/move-dom-element-without-losing-state.md",
+      "blob_sha": "54097376c1845963ccc6028b77d5657f53eaf90f"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-behaviors/parallax-scroll-effects.md",
+      "blob_sha": "6a0175d0ebd139177d278f7bf58180feefbd34d9"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-behaviors/persistent-top-layer-ui.md",
+      "blob_sha": "cc695f026fce35673832f965a39de4900117dff3"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-behaviors/physics-based-easing.md",
+      "blob_sha": "e7276daa3c7b5bd5c1b86bdbb8a73049bda2dc2b"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-behaviors/platform-controls-dismiss-dialog.md",
+      "blob_sha": "f5432c6774d259812925cf4b2ee0f716b44bc7df"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-behaviors/prevent-page-scroll-under-modal-dialog.md",
+      "blob_sha": "93bcfbdca9d7713c92271ad0f61aeabc81f528b5"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-behaviors/same-document-transitions.md",
+      "blob_sha": "281acc653aa4fc0170460f303dac232341d3db43"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-behaviors/scoped-component-transitions.md",
+      "blob_sha": "98e4f8387c1fc3bad525adc4944a25c5f37a33fd"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-behaviors/scroll-completion-effects.md",
+      "blob_sha": "b501a5e30eb5a0d9c9d17c079dfe6f160266f4eb"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-behaviors/scroll-entry-exit-effects.md",
+      "blob_sha": "1d323045be8e2e5275c3da181afce6ae2684bede"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-behaviors/scroll-snap-realtime-feedback.md",
+      "blob_sha": "da159df10d65514bb9eeddc2d00f006eeae93f3d"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-behaviors/scroll-snap-state-sync.md",
+      "blob_sha": "c23b5c40b589eafe4588fdafefb90274c4e31098"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-behaviors/scroll-target-on-load.md",
+      "blob_sha": "242182d651f204f915045ed3b99d5633fb8828ef"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-behaviors/scrollytelling.md",
+      "blob_sha": "afc40ce2f1d9c9b04a72edabc97d8771f5191dd2"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-behaviors/search-hidden-content.md",
+      "blob_sha": "984e66f6f91efbaaef58c5325778175357362345"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-behaviors/sortable-table.md",
+      "blob_sha": "92329e484637910e44079e1f5f21fb6e6e033e75"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-behaviors/spatial-navigation.md",
+      "blob_sha": "38c9dd49617fba0999c68038a2c35c5225ad7c50"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-behaviors/swipe-to-remove.md",
+      "blob_sha": "2a6fcf5bb0ebb2e0c521a7b1ae3c0d6afbaacb5a"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-behaviors/swipe-to-reveal.md",
+      "blob_sha": "b6b9975c56478cdea85d548968f06d4367d374a5"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-components/accordion.md",
+      "blob_sha": "bb969b7abd1c0d9ea7aa15a5b01bad76246e19b5"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-components/app-menus.md",
+      "blob_sha": "9650fc7a15aa72101a3a2944b98127849f8a5c23"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-components/breadcrumbs.md",
+      "blob_sha": "9d6bb15fc9e92d1ebca17fe67badfae281e90c6b"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-components/card.md",
+      "blob_sha": "81fb9732532c56f07b289dddd9a0b9e327e5d1ea"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-components/carousel.md",
+      "blob_sha": "9867cfd054ba30df8c4fa1ef409dbb31527e897a"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-components/checkbox.md",
+      "blob_sha": "6b828c1296c2bb2fbe62a60500f8533cb219b1bd"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-components/context-menu.md",
+      "blob_sha": "ecc06d9ec27fa560d7c9454615d6dbde5c219318"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-components/copy-button.md",
+      "blob_sha": "5f8d39ec6db3564800b2cbc5480d456aa41af14d"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-components/dark-mode-toggle.md",
+      "blob_sha": "cec6288b60fc3bc74a38c395bc8648083bd03415"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-components/dialog.md",
+      "blob_sha": "b23c8941c64ff0643f43d52cc40f6bc9ed418a19"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-components/hovercard.md",
+      "blob_sha": "7bb8e2fa84770b41871b468a0178193abec77ad4"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-components/menu.md",
+      "blob_sha": "11b9561ea3ce36a32fdc9e74662cfefa5e7d66e3"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-components/navbar.md",
+      "blob_sha": "381dfb29616c76809440064b64d23f712f40e7dc"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-components/navigation-drawer.md",
+      "blob_sha": "6c5a6abb18ac3b01438fa04cbd2684a120cbcd97"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-components/persistent-app-tours.md",
+      "blob_sha": "c0317d144a6f7237dbfa934710e77b4307fa1d59"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-components/persistent-toast-notifications.md",
+      "blob_sha": "f7947e3b9dfcf5172d2ee822d466e4449bd3fbdd"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-components/progress-ring.md",
+      "blob_sha": "85982fa9ae589bc03ce207a960e318e3f6d06896"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-components/progress.md",
+      "blob_sha": "b71747baa3000036a51c2565c52cf5ecf7144f80"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-components/scrollspy.md",
+      "blob_sha": "1bf1a499ccbb55dfa75fcffc2a61706693c2c9bf"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-components/spinner.md",
+      "blob_sha": "0c204ecf4d6e2646657fc7424e6031e2c40e0817"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-components/stack-drill-down.md",
+      "blob_sha": "29da23ab027279e7fa717e62545ffee9858bacc8"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-components/tabs.md",
+      "blob_sha": "e3501e55e2e7602474b1ea4637490fa4256421ff"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/ui-components/toolbar.md",
+      "blob_sha": "7eaec37eda4239ff0e1d47941dcbc48337e80191"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/user-experience/content-first-noise-reduction.md",
+      "blob_sha": "57dc0343fe5031aa731499ca65dd137bad23be05"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/user-experience/form-factor-adaptation.md",
+      "blob_sha": "bdf54c461650548c7282d95810b3a27f15cd044d"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/user-experience/natural-interactions.md",
+      "blob_sha": "52b66b65ce0aa0257634a1617087ee72cf19c89d"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/visual-design/adapt-scrollbar-to-contrast-preferences.md",
+      "blob_sha": "d01e348e3701968c5b1cd1baae506d9461e79817"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/visual-design/apply-webgl-shaders.md",
+      "blob_sha": "b3555287792329efa577b202c1f75e5e7bc16765"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/visual-design/browser-ui-theming.md",
+      "blob_sha": "aca32caf16bdbdcc6dc3a77f0b6ac83699a1ab98"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/visual-design/color.md",
+      "blob_sha": "8ada8bd8fdb92623602c4bcd3ef4c88fec3fcfef"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/visual-design/complex-shapes.md",
+      "blob_sha": "880ba3af9fae89f0e8df72eb94f221cd501befe8"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/visual-design/contrast-color.md",
+      "blob_sha": "f58f80b0b4f50add1e99cb452222dad031413727"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/visual-design/custom-text-decorations.md",
+      "blob_sha": "aa02bd6f34c3d7db296fd89e89d1ea68b9bf7058"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/visual-design/customize-scrollbar-color-and-thickness.md",
+      "blob_sha": "9232910108749e70df6217747872d363942a3364"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/visual-design/dark-mode.md",
+      "blob_sha": "00627982c4af033439065f1ea0e487b3252f5777"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/visual-design/equal-width-text-lines.md",
+      "blob_sha": "8ac422997b6c18ecf72de0acdd4c924d1d59c2cc"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/visual-design/export-html-media-from-canvas.md",
+      "blob_sha": "3bbad4047bdf10cf32556fbf1e49153d68c0474d"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/visual-design/expose-canvas-content-to-browser-features.md",
+      "blob_sha": "b8f716a3ff84e89179fd5069a9afe28d7e9a8a28"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/visual-design/improve-text-layout-and-legibility.md",
+      "blob_sha": "5d259bcf1315e247c6eafd025228eaa6960ffd52"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/visual-design/interactive-content-in-3d-scenes.md",
+      "blob_sha": "733ed31c85c7b86d4237c2a4871479c1f259da31"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/visual-design/precise-text-alignment.md",
+      "blob_sha": "b45f5f29ff5abe0f013a562e49725a9dde33a522"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/visual-design/shaped-cutouts.md",
+      "blob_sha": "83a749b0bbeb9c543905ade538f1e4e27442de5a"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/visual-design/teaser.md",
+      "blob_sha": "8f12ce05533cf8de5e607c3ddf3ea71868f3db58"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/visual-design/typography.md",
+      "blob_sha": "80ba1267aa3ebaefcdf6ec71c7f42d8bb34b45f0"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/visual-design/visual-effects.md",
+      "blob_sha": "1bdc987d58d48b38f4d2b436b808a709cad87179"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/visual-design/visually-stable-font-fallbacks.md",
+      "blob_sha": "62523adf2e28608750f25be820dd5c54edfdd45c"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/visual-design/visually-stable-mixed-fonts.md",
+      "blob_sha": "e2c3035ac0bea1e26e060bd3f72ad7cfd246f1a8"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/visual-design/visually-texture-content.md",
+      "blob_sha": "4bbe1d26e808cc5e7ef1f6060b6b79cdcd4200f1"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/wasm/cpp-on-the-web.md",
+      "blob_sha": "b42460a7c0d87e5c17e36bbc72e471cca58b61e7"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/webmcp/agentic-forms.md",
+      "blob_sha": "c47d285a89fb56cef61a368690fca83182860cdc"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/webmcp/agentic-javascript-tools.md",
+      "blob_sha": "41fab132ab8a0b963070e2a94350e0ed87e4c401"
+    },
+    {
+      "path": "skills/modern-web-guidance/guides/webmcp/webmcp.md",
+      "blob_sha": "f8e7c70e4cd2d8f681390b2b1b322e6aa95a353b"
+    }
+  ]
+}

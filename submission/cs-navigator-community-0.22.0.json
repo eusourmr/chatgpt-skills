@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "product": "CS Navigator",
+  "version": "0.22.0",
+  "submission_state": "package_preparation_portal_not_verified",
+  "identity": "cs-navigator-community",
+  "architecture": "skills-only",
+  "skill_count": 6,
+  "publisher_proposed": "Ricardo Moreira da Rocha",
+  "verified_identity": false,
+  "public_directory_approved": false,
+  "portal_draft_uploaded": false,
+  "legal_attestations_completed": false,
+  "review_cases_required_for_mcp": false,
+  "developer_demo_required_for_mcp": false,
+  "release_scope": "public GitHub",
+  "targeting": "worldwide requested; portal verification pending",
+  "stable_downloads": [
+    "https://github.com/eusourmr/chatgpt-skills/releases/latest/download/cs-navigator-community.zip",
+    "https://github.com/eusourmr/chatgpt-skills/releases/latest/download/cs-navigator-skill.zip"
+  ],
+  "official_install_url": null,
+  "open_gates": [
+    "publisher eligibility",
+    "portal checks and attestations",
+    "independent host installation and behavior",
+    "directory approval"
+  ]
+}

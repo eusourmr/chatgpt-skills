@@ -1,0 +1,64 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "cs-navigator-community",
+  "version": "0.22.0",
+  "description": "Six portable skills for native-first curation, semantic quality, web guidance and natural communication, with lightweight onboarding.",
+  "author": {
+    "name": "Ricardo Moreira da Rocha",
+    "url": "https://github.com/eusourmr/chatgpt-skills"
+  },
+  "homepage": "https://github.com/eusourmr/chatgpt-skills",
+  "repository": "https://github.com/eusourmr/chatgpt-skills",
+  "license": "MIT",
+  "keywords": [
+    "cs-navigator",
+    "curation",
+    "skills",
+    "natural-writing",
+    "web",
+    "native-first"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "CS Navigator",
+        "shortDescription": "Your skill curator",
+        "longDescription": "CS Navigator helps you choose the simplest useful workflow and improve the quality of your work. Six skills cover general curation, faithful editing, academic writing, document compliance, engineering investigation, and UX review. It preserves meaning, checks evidence and avoids unnecessary steps. The package works without a developer-operated app or mandatory external service. Availability of individual capabilities depends on the host.",
+        "developerName": "Ricardo Moreira da Rocha",
+        "category": "Productivity",
+        "defaultPrompt": [
+          "Use CS Navigator as my curator.",
+          "Improve this text without changing its meaning.",
+          "Review my workflow and suggest the simplest useful method."
+        ],
+        "websiteURL": "https://github.com/eusourmr/chatgpt-skills",
+        "supportURL": "https://github.com/eusourmr/chatgpt-skills/blob/main/docs/SUPPORT.md",
+        "privacyPolicyURL": "https://github.com/eusourmr/chatgpt-skills/blob/main/docs/PRIVACY.md",
+        "termsOfServiceURL": "https://github.com/eusourmr/chatgpt-skills/blob/main/docs/TERMS.md",
+        "logo": "./assets/cs-icon.png",
+        "composerIcon": "./assets/cs-icon.png"
+      },
+      "onboardingSkill": "./skills/cs-navigator-community/SKILL.md",
+      "publication": {
+        "release_notes": "0.22.0: simplified onboarding, permanent download aliases, portable six-skill package, corrected listing metadata and existing brand icon; no mandatory external connection.",
+        "countries": [],
+        "translations": {
+          "pt-BR": {
+            "subtitle": "Seu canivete suíço de Skills",
+            "description": "Curadoria de seis Skills para qualidade semântica, escrita natural, revisão acadêmica, conformidade documental, investigação técnica e UX. Sem conexão externa obrigatória."
+          }
+        }
+      },
+      "review": {
+        "prompts": [
+          "Use CS Navigator as my curator and explain how to start.",
+          "Rewrite this sentence without changing the facts: The delivery costs R$ 120 and may arrive on 20 December.",
+          "Review an academic outline for unsupported claims and missing sources.",
+          "Review a web form for accessibility and usability.",
+          "Quanto é 17 × 4?",
+          "Can you automatically install every skill in every chat?"
+        ]
+      }
+    }
+  }
+}
