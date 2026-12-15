@@ -1,8 +1,6 @@
 #!/usr/bin/env python3
 """Build portable public downloads; do not publish the account-bound Web package."""
 import hashlib
-import io
-from PIL import Image, ImageOps
 import json
 import re
 import stat
@@ -33,14 +31,6 @@ def source_files():
                 raise ValueError("Private app or MCP binding forbidden")
             entries[name] = p.read_bytes()
     entries["LICENSE"] = (ROOT / "LICENSE").read_bytes()
-    # Reuse the existing artwork; normalize the public listing PNG to 512x512.
-    original = Image.open(io.BytesIO(entries["assets/cs-icon.png"])).convert("RGBA")
-    artwork = ImageOps.contain(original, (512, 512), Image.Resampling.LANCZOS)
-    canvas = Image.new("RGBA", (512, 512), (0, 0, 0, 0))
-    canvas.alpha_composite(artwork, ((512-artwork.width)//2, (512-artwork.height)//2))
-    png = io.BytesIO()
-    canvas.save(png, format="PNG", optimize=False, compress_level=9)
-    entries["assets/cs-icon.png"] = png.getvalue()
     for p, data in entries.items():
         if re.search(rb"(asdk_app_[0-9a-f]{16,}|pluginrel_[0-9a-f]{16,}|plugins_[0-9a-f]{16,})", data):
             raise ValueError("Account-specific identifier: " + p)
@@ -69,6 +59,22 @@ def source_files():
         assert data[:8] == bytes.fromhex("89504e470d0a1a0a") and len(data) <= 5 * 1024 * 1024
         width, height = (int.from_bytes(data[o:o+4], "big") for o in (16,20))
         assert width == height and width >= (256 if key == "logo" else 48)
+        # Check PNG chunks and decompress scanlines, not just the header.
+        import zlib
+        pos, compressed = 8, bytearray()
+        while pos < len(data):
+            n = int.from_bytes(data[pos:pos+4], "big")
+            kind = data[pos+4:pos+8]
+            body = data[pos+8:pos+8+n]
+            assert pos + 12 + n <= len(data)
+            assert zlib.crc32(kind + body) == int.from_bytes(data[pos+8+n:pos+12+n], "big")
+            if kind == b"IDAT": compressed.extend(body)
+            pos += n + 12
+            if kind == b"IEND": break
+        assert kind == b"IEND" and pos == len(data)
+        decoded = zlib.decompress(compressed)
+        assert data[24:29] == bytes([2,3,0,0,0])
+        assert len(decoded) == height * (1 + (width * 2 + 7)//8)
     assert ext["onboardingSkill"].removeprefix("./") in entries
     assert b"CS-ON-01" in entries[ext["onboardingSkill"].removeprefix("./")]
     assert all(overlay["interface"].get(k) == v for k,v in interface.items())
