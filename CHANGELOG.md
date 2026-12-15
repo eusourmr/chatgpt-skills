@@ -1,11 +1,19 @@
 # Changelog
 
-> **Community 0.21.0 — public GitHub download:** the portable six-Skill edition has no private app binding or mandatory MCP. Download the complete plugin or individual curator/specialist Skill ZIPs from [Releases](https://github.com/eusourmr/chatgpt-skills/releases/tag/cs-navigator-v0.21.0); use only supported installation surfaces. GitHub distribution does not establish OpenAI directory approval or host qualification. The original 0.17.0 Evergreen Core is a separate legacy package; the private Web 0.21.0 remains unchanged. [Installation / instalação](docs/INSTALL_COMMUNITY_0210.md).
+> **CS Navigator Community 0.22.0 — One Click:** [download complete plugin](https://github.com/eusourmr/chatgpt-skills/releases/latest/download/cs-navigator-community.zip) · [download curator Skill](https://github.com/eusourmr/chatgpt-skills/releases/latest/download/cs-navigator-skill.zip). Stable download aliases and simplified onboarding; skills-only submission package prepared, directory approval unverified. Private Web 0.21.0 unchanged. [Install / instalação](docs/INSTALL_COMMUNITY_0220.md).
+
+
+> **Historical Community 0.21.0 — public GitHub download:** the portable six-Skill edition has no private app binding or mandatory MCP. Download the complete plugin or individual curator/specialist Skill ZIPs from [Releases](https://github.com/eusourmr/chatgpt-skills/releases/tag/cs-navigator-v0.21.0); use only supported installation surfaces. GitHub distribution does not establish OpenAI directory approval or host qualification. The original 0.17.0 Evergreen Core is a separate legacy package; the private Web 0.21.0 remains unchanged. [Installation / instalação](docs/INSTALL_COMMUNITY_0210.md).
 
 
 All notable changes to ChatGPT Skills are documented here.
 
 **Current stable GitHub CS Navigator line: 0.17.0. Personal ChatGPT Web plugin: 0.21.0 (source verified 4 Dec 2026).** Public Plugin Directory availability is still pending. The `chatgpt-skills` npm CLI remains independently versioned at `0.4.0`.
+
+## Community 0.22.0 — One Click — 2026-12-15
+
+- Permanent download aliases, six-Skill bundle and standalone curator, lightweight onboarding CS-ON-01; listing metadata, logo, translations and portal preparation.
+- No private app, MCP, local executor or global activation promise. Directory eligibility and independent host tests pending. Private Web 0.21.0 unchanged.
 
 ## Community 0.21.0 — public GitHub distribution — 2026-12-04
 

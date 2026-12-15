@@ -1,10 +1,10 @@
 # CS Navigator Privacy Policy
 
 **Effective date:** 2026-10-11  
-**Last revised:** 2026-10-11  
-**Current product release:** CS Navigator 0.17.0 — Learning & Academic Mastery
+**Last revised:** 2026-12-15  
+**Scope:** Community 0.22.0 skills-only; optional Registry used by separate private/legacy editions
 
-CS Navigator is an independent community project maintained by Ricardo Moreira da Rocha. It provides a small skill-based curator layer and an optional read-only Model Context Protocol (MCP) registry service. This policy describes **the developer-operated registry service**, rather than replacing OpenAI's own privacy policies for ChatGPT or other products.
+CS Navigator is an independent community project maintained by Ricardo Moreira da Rocha. The Community 0.22.0 package contains instructions and reference files only, with no developer-operated app, bundled MCP, account registration, tracking script or mandatory external service. Ordinary use of its skills relies on the host's own processing and permissions. If a user separately connects the optional Registry, the following Registry-specific policy applies. No raw private prompts should be sent to the Registry. It provides a small skill-based curator layer and an optional read-only Model Context Protocol (MCP) registry service. This policy describes **the developer-operated registry service**, rather than replacing OpenAI's own privacy policies for ChatGPT or other products.
 
 **Registry MCP endpoint:** https://chatgpt-skills.onrender.com/mcp  
 **Public project and support:** https://github.com/eusourmr/chatgpt-skills
