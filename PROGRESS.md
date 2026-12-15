@@ -9,7 +9,7 @@
 | Skills Verificadas (curadoria governada) | **15** |
 | Skills da Comunidade | **4** |
 | Skills em rascunho | **48** |
-| Desatualizadas (>90 dias) | **0** |
+| Desatualizadas (>90 dias) | **31** |
 | Rejeições registradas | **0** |
 | Última atualização | **11/10/2026** |
 

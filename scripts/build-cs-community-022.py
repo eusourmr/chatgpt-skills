@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Build portable public downloads; do not publish the account-bound Web package."""
 import hashlib
+import io
+from PIL import Image, ImageOps
 import json
 import re
 import stat
@@ -31,6 +33,14 @@ def source_files():
                 raise ValueError("Private app or MCP binding forbidden")
             entries[name] = p.read_bytes()
     entries["LICENSE"] = (ROOT / "LICENSE").read_bytes()
+    # Reuse the existing artwork; normalize the public listing PNG to 512x512.
+    original = Image.open(io.BytesIO(entries["assets/cs-icon.png"])).convert("RGBA")
+    artwork = ImageOps.contain(original, (512, 512), Image.Resampling.LANCZOS)
+    canvas = Image.new("RGBA", (512, 512), (0, 0, 0, 0))
+    canvas.alpha_composite(artwork, ((512-artwork.width)//2, (512-artwork.height)//2))
+    png = io.BytesIO()
+    canvas.save(png, format="PNG", optimize=False, compress_level=9)
+    entries["assets/cs-icon.png"] = png.getvalue()
     for p, data in entries.items():
         if re.search(rb"(asdk_app_[0-9a-f]{16,}|pluginrel_[0-9a-f]{16,}|plugins_[0-9a-f]{16,})", data):
             raise ValueError("Account-specific identifier: " + p)
@@ -50,7 +60,7 @@ def source_files():
     assert interface["category"] == "Productivity"
     prompts = interface["defaultPrompt"]
     assert 1 <= len(prompts) <= 3 and len(set(prompts)) == len(prompts)
-    assert all(0 < len(p) <= 128 and "\\n" not in p and "@" not in p for p in prompts)
+    assert all(0 < len(p) <= 128 and len(p.splitlines()) == 1 and "@" not in p for p in prompts)
     for key in ("websiteURL", "supportURL", "privacyPolicyURL", "termsOfServiceURL"):
         assert interface[key].startswith("https://github.com/eusourmr/chatgpt-skills")
     for key in ("logo", "composerIcon"):

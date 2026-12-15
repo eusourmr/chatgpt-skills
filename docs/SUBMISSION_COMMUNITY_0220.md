@@ -4,7 +4,7 @@
 The public portable package is skills-only and separate from the installed private Web plugin. Listing name CS Navigator; stable technical identity cs-navigator-community; proposed publisher Ricardo Moreira da Rocha (from prior submission metadata, actual verified identity must be selected in portal); Productivity; existing logo and composer icon; four published GitHub URLs; three starters, six optional review prompts; PT-BR translation; worldwide targeting requested (countries=[]). MIT project; no developer-operated commerce or mandatory external service in this package. No MCP app cases, demo or reviewer credentials required for a pure skills-only plugin.
 
 ## Evidence and gates
-- Package CI validates manifest identity, six skills, references, listing lengths, icon dimensions/type, no private bindings, no hooks/scripts, deterministic archives and hashes.
+- Package CI validates manifest identity, six skills, references, listing lengths, icon dimensions/type (512×512 PNG normalized from existing artwork using a pinned build-only Pillow dependency), no private bindings, no hooks/scripts, deterministic archives and hashes.
 - Source URLs: README, SUPPORT, PRIVACY, TERMS; Community privacy scope distinguishes native host processing from optional Registry.
 - Portal eligibility for skills-only public submissions is not verified. No draft upload, scan, submission, approval, or public directory URL claimed.
 - Existing private Web plugin remains 0.21.0; the Skill reader in the 15 Dec 2026 conversation returned 0.21.0. Registry status returned 61 metadata capabilities; does not prove Community 0.22.0 host invocation.

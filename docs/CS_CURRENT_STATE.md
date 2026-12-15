@@ -23,7 +23,7 @@
 | Web Labs histórica | 0.20.0-beta.10, experimento isolado na main via [PR #147](https://github.com/eusourmr/chatgpt-skills/pull/147), merge 4bfbbdddbc397618d0462b2f8863dd67d33953c2 | Não instalada; 0 casos WEB de host executados |
 | CI beta.10 | Quatro workflows concluídos com sucesso no head e308ee4c274c047cecefc4fab95d94cf87f7c390; [build e artefato](https://github.com/eusourmr/chatgpt-skills/actions/runs/47343690966) | Hash do artefato externo do Actions não é hash do ZIP interno; não inferir homologação |
 | Registry | Chamada real registry_status em 04/12: 61 capacidades distribuíveis, publicação declarada 11/10/2026, snapshot revisado em 23/11 | Metadados somente leitura; não significa 61 capacidades instaladas |
-| Catálogo | 79 itens de qualidade, 80 editoriais (uma coleção), 63 autorais, 48 rascunhos | Sem promoção de rascunhos por contagem |
+| Catálogo | 79 itens de qualidade, 80 editoriais (uma coleção), 63 autorais, 48 rascunhos, 31 com revisão vencida (>90 dias) em 15/12 | Sem promoção de rascunhos por contagem |
 | Diretório público OpenAI | Aprovação/publicação não verificadas nesta revisão | Último registro de portal é histórico |
 
 ## Proveniência do Registry (F3.2)
@@ -42,6 +42,7 @@ Em 04/12/2026, o Plugin Creator atualizou o mesmo plugin pessoal privado, releas
 - P0 F3.1/CUR08: doze casos em sessões independentes, inventário e leitura reais; congelar versão alvo antes da execução.
 - P0 PC-04: controle sem CS, tratamento isolado, mesmos prompts/modelo/configuração e revisão independente; [issue #144](https://github.com/eusourmr/chatgpt-skills/issues/144).
 - P0 WEB01–12: qualificar a 0.21.0 no host; instalação privada e comportamento são evidências distintas.
+- P1 Frescor: 31 registros vencidos por idade, revisão de fonte necessária; nenhum timestamp renovado sem evidência.
 - P1 F3.3: três revisões iniciais de fonte, 12 casos planejados, 48 rascunhos ainda não promovidos.
 - P1 F4: testar instalação/atualização/rollback por terceiro, sincronização pessoal não demonstrada. Build canônico F4.1 está concluído; F3.2 snapshot verificado, origem histórica desconhecida.
 - P2 distribuição pública somente após requisitos externos e revisão explícita.
